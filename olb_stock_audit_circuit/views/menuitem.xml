@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Justo detrás de los roles: el circuito se declara con ellos. -->
+    <menuitem id="menu_stock_audit_circuit"
+              name="Stock circuits"
+              parent="olb_account_audit_engine.menu_account_audit_configuration"
+              action="stock_audit_circuit_action"
+              sequence="20"/>
+</odoo>

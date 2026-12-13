@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_stock_audit" model="ir.ui.view">
+        <field name="name">res.config.settings.form.stock.audit</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id"
+               ref="olb_account_audit_engine.res_config_settings_view_form_audit"/>
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='account_audit_roles_setting']"
+                   position="before">
+                <setting id="stock_audit_inventory_mode_setting"
+                         string="Inventory method"
+                         help="Until this is answered, the stock circuit check reports as not evaluable instead of raising the whole of the purchases.">
+                    <field name="stock_audit_inventory_mode"/>
+                </setting>
+                <setting id="stock_audit_circuit_setting"
+                         string="Stock circuits"
+                         help="Which purchase, change in stock and stock accounts belong together."
+                         invisible="stock_audit_inventory_mode != 'perpetual'">
+                    <button name="action_open_stock_audit_circuit" type="object"
+                            string="Declare the circuits" class="btn-link"
+                            icon="fa-arrow-right"/>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,1044 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* olb_stock_audit_circuit
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-24 06:47+0000\n"
+"PO-Revision-Date: 2026-09-24 06:47+0000\n"
+"Last-Translator: Olbrix\n"
+"Language-Team: Olbrix\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"%(circuit)s: %(purchase)s bought against %(variation)s of change in stock "
+"leaves %(residue)s at %(date)s"
+msgstr ""
+"%(circuit)s: %(purchase)s de compras contra %(variation)s de variación de "
+"existencias dejan %(residue)s al %(date)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"%(company)s has declared no purchase circuit and its chart does not need "
+"one: Odoo's standard valuation posts purchases straight to the stock or "
+"expense accounts, with no purchases / change in stock pair to reconcile. "
+"ST-04 compares the stock accounts with the stock value, and PU-01 and PU-02 "
+"cover the pending receipts and bills."
+msgstr ""
+"%(company)s no ha declarado ningún circuito de compras y su plan de cuentas "
+"no lo necesita: la valorización estándar de Odoo registra las compras "
+"directamente en las cuentas de existencias o de gastos, sin un par compras /"
+" variación de existencias que conciliar. ST-04 compara las cuentas de "
+"existencias con el valor de las existencias, y PU-01 y PU-02 cubren las "
+"recepciones y facturas pendientes."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"%(company)s has not said whether it keeps a perpetual or a periodic "
+"inventory."
+msgstr "%(company)s no ha dicho si lleva inventario permanente o periódico."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"%(company)s keeps a periodic inventory, so what was bought never passes "
+"through the change in stock and the difference is not a defect."
+msgstr ""
+"%(company)s lleva inventario periódico, así que lo comprado nunca pasa por "
+"la variación de existencias y la diferencia no es un defecto."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"%(company)s keeps a perpetual inventory but has not declared a single "
+"circuit."
+msgstr ""
+"%(company)s lleva inventario permanente pero no ha declarado ningún "
+"circuito."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "%(company)s keeps no inventory: it never valued nor moved any stock."
+msgstr "%(company)s no lleva inventario: nunca valorizó ni movió existencias."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "%(label)s, %(count)s entries"
+msgstr "%(label)s, %(count)s asientos"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ", explained by %(count)s causes"
+msgstr ", explicado por %(count)s causas"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+". The change in stock barely moves against the purchases, so this circuit is"
+" probably not being kept and the figure is not a defect"
+msgstr ""
+". La variación de existencias apenas se mueve frente a las compras, así que "
+"probablemente este circuito no se lleva y la cifra no es un defecto"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.actions.act_window,help:olb_stock_audit_circuit.stock_audit_circuit_action
+msgid ""
+"A circuit ties together what a family of goods is bought into,\n"
+"                the change it makes to the stock and where it ends up in the\n"
+"                balance sheet. A shop declares one; a company that manufactures\n"
+"                declares one per family, because adding them together produces\n"
+"                a figure with no meaning."
+msgstr ""
+"Un circuito une la cuenta donde se compra una familia de\n"
+"                existencias, la variación que produce y la cuenta de balance\n"
+"                donde queda. Un comercio declara uno; una empresa que fabrica\n"
+"                declara uno por familia, porque sumarlos da una cifra sin\n"
+"                significado."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.constraint,message:olb_stock_audit_circuit.constraint_stock_audit_circuit_company_name_uniq
+msgid "A company cannot declare the same circuit twice."
+msgstr "Una empresa no puede declarar el mismo circuito dos veces."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model,name:olb_stock_audit_circuit.model_account_audit_executor
+msgid "Account Audit Executor"
+msgstr "Ejecutor de auditoría contable"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,help:olb_stock_audit_circuit.field_stock_audit_circuit__variation_role_id
+msgid "Accounts that receive the change the purchase made to the stock."
+msgstr ""
+"Cuentas que reciben la variación que la compra produjo en las existencias."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,help:olb_stock_audit_circuit.field_stock_audit_circuit__purchase_role_id
+msgid "Accounts that receive what was bought."
+msgstr "Cuentas donde se registra lo comprado."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_form
+msgid "Anything worth knowing about how this company keeps this circuit."
+msgstr "Lo que convenga saber sobre cómo lleva esta empresa este circuito."
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_form
+msgid "Archived"
+msgstr "Archivado"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,help:olb_stock_audit_circuit.field_stock_audit_circuit__inventory_role_id
+msgid ""
+"Balance sheet accounts the goods end up in. Not part of the residue: it is "
+"shown so the finding can be read against the balance."
+msgstr ""
+"Cuentas de balance donde quedan las existencias. No forman parte del "
+"residuo: se muestran para poder leer el hallazgo contra el balance."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Bill lines that are not goods: discounts, services (C3)"
+msgstr "Líneas de factura que no son mercadería: descuentos, servicios (C3)"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__variation_role_id
+msgid "Change in Stock"
+msgstr "Variación de existencias"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Change in stock"
+msgstr "Variación de existencias"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model,name:olb_stock_audit_circuit.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__company_id
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_search
+msgid "Company"
+msgstr "Empresa"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model,name:olb_stock_audit_circuit.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ajustes de configuración"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__linked_cost_role_id
+msgid "Costs Linked to the Purchase"
+msgstr "Costos vinculados con las compras"
+
+#. module: olb_stock_audit_circuit
+#: model:account.audit.reference,name:olb_stock_audit_circuit.reference_ias_2_cost
+msgid "Costs of purchase"
+msgstr "Costos de adquisición"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Count results posted to the change in stock (ST-03)"
+msgstr ""
+"Resultados del conteo registrados en la variación de existencias (ST-03)"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__currency_id
+msgid "Currency"
+msgstr "Moneda"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Customer returns and deliveries"
+msgstr "Devoluciones y entregas a clientes"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.actions.act_window,help:olb_stock_audit_circuit.stock_audit_circuit_action
+msgid "Declare a stock circuit"
+msgstr "Declare un circuito de existencias"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.res_config_settings_view_form_stock_audit
+msgid "Declare the circuits"
+msgstr "Declarar los circuitos"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_account_audit_executor__display_name
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_res_company__display_name
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"Each cause has its own fix; a single entry against the residue would hide "
+"them."
+msgstr ""
+"Cada causa tiene su propia corrección; un solo asiento contra el residuo las"
+" escondería."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,help:olb_stock_audit_circuit.field_stock_audit_circuit__linked_cost_role_id
+msgid ""
+"Freight, customs and agency costs that belong to the cost of the goods. They"
+" are part of the circuit and their balance is part of the residue."
+msgstr ""
+"Flete, aduana y agencia que forman parte del costo de la existencia. "
+"Pertenecen al circuito y su saldo forma parte del residuo."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_account_audit_executor__id
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_res_company__id
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_res_config_settings__id
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__id
+msgid "ID"
+msgstr "ID"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_res_company__stock_audit_inventory_mode
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_res_config_settings__stock_audit_inventory_mode
+msgid "Inventory Method"
+msgstr "Método de inventario"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.res_config_settings_view_form_stock_audit
+msgid "Inventory method"
+msgstr "Método de inventario"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Journal entries by hand"
+msgstr "Asientos manuales"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Landed costs outside the linked costs (A3)"
+msgstr "Costos en destino fuera de los costos vinculados (A3)"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Largest: %(label)s."
+msgstr "La mayor: %(label)s."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Linked costs"
+msgstr "Costos vinculados"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Linked costs not capitalised (A5)"
+msgstr "Costos vinculados sin capitalizar (A5)"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_form
+msgid "Merchandise"
+msgstr "Mercaderías"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Moves through inventory, production or transit locations"
+msgstr "Movimientos por ubicaciones de inventario, producción o tránsito"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__note
+msgid "Note"
+msgstr "Nota"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Open the circuit items"
+msgstr "Abrir los apuntes del circuito"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Other entries"
+msgstr "Otros asientos"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields.selection,name:olb_stock_audit_circuit.selection__res_company__stock_audit_inventory_mode__periodic
+msgid "Periodic: the stock is only counted at the close"
+msgstr "Periódico: la existencia solo se cuenta al cierre"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields.selection,name:olb_stock_audit_circuit.selection__res_company__stock_audit_inventory_mode__perpetual
+msgid "Perpetual: every purchase changes the stock"
+msgstr "Permanente: cada compra mueve la existencia"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__purchase_role_id
+msgid "Purchases"
+msgstr "Compras"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"Receipts with a purchase order against their bills: price, rate or quantity "
+"(PU-01, PU-02)"
+msgstr ""
+"Recepciones con orden de compra frente a sus facturas: precio, tipo de "
+"cambio o cantidad (PU-01, PU-02)"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_form
+msgid "Scope"
+msgstr "Alcance"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_stock_audit_circuit__inventory_role_id
+msgid "Stock"
+msgstr "Existencias"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model,name:olb_stock_audit_circuit.model_stock_audit_circuit
+msgid "Stock Audit Circuit"
+msgstr "Circuito de existencias auditado"
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,field_description:olb_stock_audit_circuit.field_res_company__stock_audit_circuit_ids
+msgid "Stock Circuits"
+msgstr "Circuitos de existencias"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_form
+msgid "Stock circuit"
+msgstr "Circuito de existencias"
+
+#. module: olb_stock_audit_circuit
+#: model:account.audit.check,name:olb_stock_audit_circuit.check_inventory_circuit_residue
+msgid "Stock circuit residue"
+msgstr "Residuo del circuito de existencias"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/res_company.py:0
+#: model:ir.actions.act_window,name:olb_stock_audit_circuit.stock_audit_circuit_action
+#: model:ir.ui.menu,name:olb_stock_audit_circuit.menu_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.res_config_settings_view_form_stock_audit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_list
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_search
+msgid "Stock circuits"
+msgstr "Circuitos de existencias"
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.stock_audit_circuit_view_form
+msgid "The circuit"
+msgstr "El circuito"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "The circuit %(circuit)s has no account mapped for %(roles)s."
+msgstr ""
+"El circuito %(circuit)s no tiene ninguna cuenta asignada para %(roles)s."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"The closing entries of Accounting that reverse on the first day (%(amount)s)"
+" are not measured."
+msgstr ""
+"No se miden los asientos de cierre de Contabilidad que se revierten el día 1"
+" (%(amount)s)."
+
+#. module: olb_stock_audit_circuit
+#: model:account.audit.reference,summary:olb_stock_audit_circuit.reference_ias_2_cost
+msgid ""
+"The cost of purchase comprises the price, the import duties and the "
+"transport and handling directly attributable to the acquisition. A cost left"
+" in an expense account is a cost missing from the stock."
+msgstr ""
+"El costo de adquisición comprende el precio, los aranceles de importación y "
+"el transporte y manipulación directamente atribuibles a la compra. Un costo "
+"que se quedó en una cuenta de gasto es un costo que le falta a la "
+"existencia."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/stock_audit_circuit.py:0
+msgid ""
+"The purchase and the change in stock cannot be the same role: the residue "
+"would always be zero."
+msgstr ""
+"La compra y la variación de existencias no pueden ser el mismo rol: el "
+"residuo sería siempre cero."
+
+#. module: olb_stock_audit_circuit
+#: model:ir.model.fields,help:olb_stock_audit_circuit.field_res_company__stock_audit_inventory_mode
+#: model:ir.model.fields,help:olb_stock_audit_circuit.field_res_config_settings__stock_audit_inventory_mode
+msgid ""
+"Until this is answered, the circuit check reports as not evaluable rather "
+"than raising the whole of the purchases as a difference."
+msgstr ""
+"Mientras no se responda, el chequeo del circuito informa como no evaluable "
+"en vez de levantar todas las compras como diferencia."
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.res_config_settings_view_form_stock_audit
+msgid ""
+"Until this is answered, the stock circuit check reports as not evaluable "
+"instead of raising the whole of the purchases."
+msgstr ""
+"Mientras no se responda, el chequeo del circuito de existencias informa como"
+" no evaluable en vez de levantar todas las compras."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid "Value rewritten by hand (SV-06)"
+msgstr "Valor reescrito a mano (SV-06)"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"Vendor receipts without a purchase order (no bill will ever match them)"
+msgstr ""
+"Recepciones de proveedor sin orden de compra (ninguna factura las va a "
+"cruzar)"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"What was bought (%(purchase)s) against the change it made to the stock "
+"(%(variation)s) leaves %(residue)s, explained to the cent by the breakdown: "
+"each line names the check that fixes it."
+msgstr ""
+"Lo comprado (%(purchase)s) frente a la variación que produjo en las "
+"existencias (%(variation)s) deja %(residue)s, explicado al céntimo en el "
+"desglose: cada línea nombra el chequeo que la corrige."
+
+#. module: olb_stock_audit_circuit
+#: model:account.audit.check,description:olb_stock_audit_circuit.check_inventory_circuit_residue
+msgid ""
+"What was bought against the change it made to the stock, one circuit at a "
+"time, explained to the cent by cause: count results, receipts without a "
+"purchase order, revaluations by hand, linked costs not capitalised, bill "
+"lines that are not goods, receipts against their bills, moves through "
+"virtual locations, landed costs and entries by hand. Each cause names the "
+"check that fixes it. The closing entries of Accounting that reverse on the "
+"first day, and the closing adjustments of the audit, are not measured."
+msgstr ""
+"Lo comprado frente a la variación que produjo en las existencias, circuito "
+"por circuito, explicado al céntimo por causa: resultados del conteo, "
+"recepciones sin orden de compra, revalorizaciones a mano, costos vinculados "
+"sin capitalizar, líneas de factura que no son mercadería, recepciones frente"
+" a sus facturas, movimientos por ubicaciones virtuales, costos en destino y "
+"asientos manuales. Cada causa nombra el chequeo que la corrige. No se miden "
+"los asientos de cierre de Contabilidad que se revierten el día 1 ni los "
+"ajustes de cierre de la auditoría."
+
+#. module: olb_stock_audit_circuit
+#: model_terms:ir.ui.view,arch_db:olb_stock_audit_circuit.res_config_settings_view_form_stock_audit
+msgid "Which purchase, change in stock and stock accounts belong together."
+msgstr "Qué cuentas de compra, variación y existencias van juntas."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"With a perpetual inventory, every purchase reaches the stock: what is left "
+"between purchases and the change in stock is a document missing or misplaced"
+" (IAS 2.10)."
+msgstr ""
+"Con inventario permanente, toda compra llega a las existencias: lo que queda"
+" entre las compras y la variación es un documento que falta o que se "
+"registró donde no correspondía (NIC 2.10)."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor.py:0
+msgid ""
+"Work the breakdown from the largest line, in the check it names; the residue"
+" moves by itself as each one is fixed."
+msgstr ""
+"Trabaje el desglose desde la línea mayor, en el chequeo que nombra; el "
+"residuo se mueve solo a medida que se corrige cada una."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/res_company.py:0
+msgid "company_id"
+msgstr "company_id"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(amount)s of %(label)s"
+msgstr "%(amount)s de %(label)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(circuit)s: %(count)s order lines received and not billed for %(amount)s at %(date)s"
+msgstr "%(circuit)s: %(count)s líneas de compra recibidas y no facturadas por %(amount)s al %(date)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(circuit)s: %(count)s order lines billed and not received for %(amount)s at %(date)s"
+msgstr "%(circuit)s: %(count)s líneas de compra facturadas y no recibidas por %(amount)s al %(date)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(circuit)s: %(count)s entries by hand move %(amount)s of the purchases or the change in stock"
+msgstr "%(circuit)s: %(count)s asientos manuales mueven %(amount)s de las compras o de la variación de existencias"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Reclassification left in draft. Review it and post it."
+msgstr "Reclasificación dejada en borrador. Revísela y contabilícela."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Reclassifications of the stock entries that hit the purchases, prepared by the audit (ST-10)"
+msgstr "Reclasificaciones de los asientos de almacén que tocaron las compras, preparadas por la auditoría (ST-10)"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(move)s%(ref)s of %(date)s"
+msgstr "%(move)s%(ref)s del %(date)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "received and not billed"
+msgstr "recibido y no facturado"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "billed and not received"
+msgstr "facturado y no recibido"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "entries by hand"
+msgstr "asientos manuales"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(company)s does not keep a perpetual inventory: the circuit has no documents to explain."
+msgstr "%(company)s no lleva inventario permanente: el circuito no tiene documentos que explicar."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Receipts, deliveries, returns or counts whose valuation entry went to a purchase account instead of the change in stock: the purchases count goods that were not bought, and the change in stock misses them."
+msgstr "Recepciones, entregas, devoluciones, conteos o ajustes de valor cuyo asiento de valuación fue a una cuenta de compras en lugar de la variación de existencias: las compras cuentan mercadería que no se compró y a la variación le falta."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid ""
+"With a perpetual inventory the purchase is booked by the bill and the stock "
+"entry only moves the change in stock against the stock."
+msgstr ""
+"Con inventario permanente la compra la registra la factura y el asiento de "
+"almacén solo mueve la variación de existencias contra las existencias."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Reclassification without reversal: the stock is right, only the purchase account was wrong."
+msgstr "Reclasificación sin extorno: las existencias están bien, solo la cuenta de compras estaba mal."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "The cost and the liability of goods received belong to the month they came in (IAS 1.27)."
+msgstr "El costo y la deuda de la mercadería recibida pertenecen al mes en que entró (NIC 1.27)."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid ""
+"Goods bought and not yet received are stock to be received at the close."
+msgstr ""
+"La mercadería comprada y aún no recibida es, al cierre, existencias por "
+"recibir."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Miscellaneous entries that touch the purchases or the change in stock without a bill or a stock move behind them."
+msgstr "Asientos de operaciones varias que tocan las compras o la variación de existencias sin una factura ni un movimiento de almacén detrás."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "The purchases and the change in stock only move with their documents; an entry by hand needs its support."
+msgstr "Las compras y la variación de existencias solo se mueven con sus documentos; un asiento manual necesita su sustento."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Reclassify each entry to where it belongs or keep its support. The audit does not prepare an entry for them."
+msgstr "Reclasifique o justifique cada asiento. La auditoría no prepara asiento para ellos."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Accounting decides entry by entry."
+msgstr "Decide Contabilidad asiento por asiento."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid ""
+"The closing adjustment needs an account in the role %(role)s of %(company)s:"
+" map it in the account roles by company."
+msgstr ""
+"El ajuste de cierre necesita una cuenta en el rol %(role)s de %(company)s: "
+"asígnela en Roles de cuenta por empresa."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "The closing adjustment needs the stock, purchase and change in stock accounts of the products of %(orders)s (the preferred accounts of the roles of the circuit %(circuit)s)."
+msgstr "El ajuste de cierre necesita las cuentas de existencias, compras y variación de existencias de los productos de %(orders)s (las cuentas preferidas de los roles del circuito %(circuit)s)."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Purchases received and not billed"
+msgstr "Compras recibidas y no facturadas"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+#. odoo-data
+#: model:account.audit.role,name:olb_stock_audit_circuit.role_unbilled_payables
+msgid "Bills to be received"
+msgstr "Facturas por recibir"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Stock received and not billed"
+msgstr "Existencias recibidas y no facturadas"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Change in stock of goods received and not billed"
+msgstr "Variación de existencias de lo recibido y no facturado"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+#. odoo-data
+#: model:account.audit.role,name:olb_stock_audit_circuit.role_goods_in_transit
+msgid "Stock to be received"
+msgstr "Existencias por recibir"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Stock billed and not received"
+msgstr "Existencias facturadas y no recibidas"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Present the purchases received and not billed"
+msgstr "Presentar las compras recibidas y no facturadas"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Present the goods billed and not received as stock to be received"
+msgstr "Presentar lo facturado y no recibido como existencias por recibir"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "The reclassification already exists."
+msgstr "La reclasificación ya existe."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Reclassification %(code)s %(circuit)s"
+msgstr "Reclasificación %(code)s %(circuit)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Stock entries posted to the purchases, moved to the change in stock. Error correction: it is not reversed. Correct the account of the category so it does not happen again."
+msgstr "Asientos de almacén registrados en las compras, llevados a la variación de existencias. Corrección de un error: no se extorna. Corrija la cuenta de la categoría para que no se repita."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "The circuit %(circuit)s has no purchase or change in stock account mapped."
+msgstr "El circuito %(circuit)s no tiene cuenta de compras o de variación de existencias asignada."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Open the journal items"
+msgstr "Abrir los apuntes"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Prepare the reclassification in draft"
+msgstr "Preparar la reclasificación en borrador"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "It is fixed by registering the bill."
+msgstr "Se corrige registrando la factura."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Open the purchase orders"
+msgstr "Abrir las órdenes de compra"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "It is fixed by validating the receipt."
+msgstr "Se corrige validando la recepción."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Open the entries"
+msgstr "Abrir los asientos"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Change in stock of the stock entries"
+msgstr "Variación de existencias de los asientos de almacén"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "already prepared"
+msgstr "ya preparada"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "its circuit no longer exists"
+msgstr "su circuito ya no existe"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid ""
+"choose the preferred account of the role %(role)s in the account roles by "
+"company: it is the change in stock that receives the reclassification"
+msgstr ""
+"elija la cuenta preferida del rol %(role)s en Roles de cuenta por empresa: "
+"es la variación de existencias que recibe la reclasificación"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Stock entries posted to the purchases"
+msgstr "Asientos de almacén registrados en las compras"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "nothing to reclassify"
+msgstr "nada que reclasificar"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "No category"
+msgstr "Sin categoría"
+
+#. module: olb_stock_audit_circuit
+#. odoo-data
+#: model:account.audit.role,description:olb_stock_audit_circuit.role_goods_in_transit
+msgid "Goods bought and billed that the warehouse has not received yet. The closing adjustment of the order lines billed and not received presents them here at the close."
+msgstr "Mercadería comprada y facturada que el almacén aún no recibe. El ajuste de cierre de las líneas facturadas y no recibidas la presenta aquí al cierre."
+
+#. module: olb_stock_audit_circuit
+#. odoo-data
+#: model:account.audit.role,description:olb_stock_audit_circuit.role_unbilled_payables
+msgid "The liability for goods received whose bill has not been issued or posted yet. The closing adjustment of the order lines received and not billed presents it here at the close, by supplier."
+msgstr "La deuda por la mercadería recibida cuya factura aún no se emite o no se registra. El ajuste de cierre de las líneas recibidas y no facturadas la presenta aquí al cierre, por proveedor."
+
+#. module: olb_stock_audit_circuit
+#. odoo-data
+#: model:account.audit.check,name:olb_stock_audit_circuit.check_inventory_circuit_documents
+msgid "Stock circuit documents"
+msgstr "Documentos del circuito de existencias"
+
+#. module: olb_stock_audit_circuit
+#. odoo-data
+#: model:account.audit.check,description:olb_stock_audit_circuit.check_inventory_circuit_documents
+msgid "The residue of each stock circuit (ST-01) taken down to its documents: the stock entries that hit a purchase account, grouped by category and by the account of the category that sent them there; the order lines received and not billed and billed and not received at the closing date, with their quantities and value; and the entries by hand on the purchases or the change in stock. It only reads. It proposes the reclassification of the stock entries (without reversal) and, at the close, the adjustments of the order lines, which reverse on the first day of the next month. Its findings do not add to the residue: they explain the one of ST-01."
+msgstr "El residuo de cada circuito de existencias (ST-01) llevado a sus documentos: los asientos de almacén que tocaron una cuenta de compras, agrupados por categoría y por la cuenta de la categoría que los mandó ahí; las líneas de compra recibidas y no facturadas y facturadas y no recibidas a la fecha de cierre, con sus cantidades y su valor; y los asientos manuales en las compras o en la variación de existencias. Solo lee. Propone la reclasificación de los asientos de almacén (sin extorno) y, al cierre, los ajustes de las líneas de compra, que se extornan el día 1 del mes siguiente. Sus hallazgos no suman al residuo: explican el del ST-01."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "By document (ST-10): %(residue)s = %(pieces)s; not explained: %(unexplained)s."
+msgstr "Por documento (ST-10): %(residue)s = %(pieces)s; sin explicar: %(unexplained)s."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "stock moves"
+msgstr "movimientos de almacén"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "changes of value"
+msgstr "cambios de valor"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "reclassification of the audit"
+msgstr "reclasificación de la auditoría"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(order)s, %(partner)s, %(product)s, ordered on %(date)s: received %(received)s, billed %(billed)s"
+msgstr "%(order)s, %(partner)s, %(product)s, pedido el %(date)s: recibido %(received)s, facturado %(billed)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(circuit)s: stock entries put %(amount)s in the purchases"
+msgstr "%(circuit)s: asientos de almacén llevaron %(amount)s a las compras"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Inventory closings of Odoo (the valuation of the period)"
+msgstr "Cierres de inventario de Odoo (la valuación del periodo)"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "the stock valuation account"
+msgstr "la cuenta de valoración de existencias"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "the change in stock of the valuation account"
+msgstr "la variación de existencias de la cuenta de valoración"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "the expense of the valuation account"
+msgstr "el gasto de la cuenta de valoración"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "the expense account"
+msgstr "la cuenta de gasto"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "stock entries in the purchases"
+msgstr "asientos de almacén en las compras"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "The stock entries in the purchases are part of the residue where they are: reclassifying them to the change in stock does not change the residue, it puts each amount in its account."
+msgstr "Los asientos de almacén en las compras son parte del residuo donde están: reclasificarlos a la variación de existencias no cambia el residuo, pone cada importe en su cuenta."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Correct the account of the category shown in each line so it does not happen again; a change of value by hand goes to the expense account of the category, so when revaluing choose the change in stock as counterpart. Then prepare the reclassification of what was already posted from the purchases to the change in stock. It is an error correction: it is not reversed."
+msgstr "Corrija la cuenta de la categoría que indica cada línea para que no se repita; un cambio de valor manual va a la cuenta de gasto de la categoría, así que al revalorizar elija la variación de existencias como contrapartida. Luego prepare la reclasificación de lo ya registrado de las compras a la variación de existencias. Es corrección de un error: no se extorna."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(circuit)s: %(count)s order line received and not billed for %(amount)s at %(date)s"
+msgstr "%(circuit)s: %(count)s línea de compra recibida y no facturada por %(amount)s al %(date)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Goods that entered the warehouse and whose bill was not posted by the closing date: the purchase and the liability are not in the books yet."
+msgstr "Mercadería que entró al almacén y cuya factura no se registró al cierre: la compra y la deuda todavía no están en los libros."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Register the bill of each order line. At the close, present what the bill will book with the closing adjustment (purchases against bills to be received and, unless the inventory closing of Odoo already booked it, stock against the change in stock), which reverses on the first day of the next month."
+msgstr "Registre la factura de cada línea de compra. Al cierre, presente lo que registrará la factura con el ajuste de cierre (compras contra facturas por recibir y, si el cierre de inventario de Odoo no lo registró ya, existencias contra variación de existencias), que se extorna el día 1 del mes siguiente."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(circuit)s: %(count)s order line billed and not received for %(amount)s at %(date)s"
+msgstr "%(circuit)s: %(count)s línea de compra facturada y no recibida por %(amount)s al %(date)s"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Bills posted by the closing date for goods the warehouse had not received: goods in transit or a receipt never validated."
+msgstr "Facturas registradas al cierre por mercadería que el almacén no había recibido: en tránsito o una recepción sin validar."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Check the receipt of each order line. At the close, present the goods as stock to be received with the closing adjustment, which reverses on the first day of the next month."
+msgstr "Revise la recepción de cada línea de compra. Al cierre, presente la mercadería como existencias por recibir con el ajuste de cierre, que se extorna el día 1 del mes siguiente."
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(circuit)s: %(count)s entry by hand moves %(amount)s of the purchases or the change in stock"
+msgstr "%(circuit)s: %(count)s asiento manual mueve %(amount)s de las compras o de la variación de existencias"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(category)s, %(kind)s: %(account)s is %(field)s of the category"
+msgstr "%(category)s, %(kind)s: %(account)s es %(field)s de la categoría"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "%(category)s, %(kind)s: %(account)s is not an account of the category (it comes from the product or the location)"
+msgstr "%(category)s, %(kind)s: %(account)s no es una cuenta de la categoría (viene del producto o de la ubicación)"
+
+#. module: olb_stock_audit_circuit
+#. odoo-python
+#: code:addons/olb_stock_audit_circuit/models/account_audit_executor_documents.py:0
+msgid "Change in stock of goods billed and not received"
+msgstr "Variación de existencias de lo facturado y no recibido"
