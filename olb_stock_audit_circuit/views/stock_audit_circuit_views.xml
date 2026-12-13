@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_audit_circuit_view_list" model="ir.ui.view">
+        <field name="name">stock.audit.circuit.list</field>
+        <field name="model">stock.audit.circuit</field>
+        <field name="arch" type="xml">
+            <list string="Stock circuits" editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="company_id" groups="base.group_multi_company"
+                       options="{'no_create': True}"/>
+                <field name="name"/>
+                <field name="purchase_role_id" options="{'no_create': True}"/>
+                <field name="variation_role_id" options="{'no_create': True}"/>
+                <field name="linked_cost_role_id" options="{'no_create': True}"/>
+                <field name="inventory_role_id" options="{'no_create': True}"
+                       optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="stock_audit_circuit_view_form" model="ir.ui.view">
+        <field name="name">stock.audit.circuit.form</field>
+        <field name="model">stock.audit.circuit</field>
+        <field name="arch" type="xml">
+            <form string="Stock circuit">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived"
+                            bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="Merchandise"/></h1>
+                    </div>
+                    <group>
+                        <group string="The circuit">
+                            <field name="purchase_role_id"
+                                   options="{'no_create': True}"/>
+                            <field name="variation_role_id"
+                                   options="{'no_create': True}"/>
+                            <field name="linked_cost_role_id"
+                                   options="{'no_create': True}"/>
+                            <field name="inventory_role_id"
+                                   options="{'no_create': True}"/>
+                        </group>
+                        <group string="Scope">
+                            <field name="company_id"
+                                   options="{'no_create': True}"
+                                   groups="base.group_multi_company"/>
+                            <field name="sequence"/>
+                            <field name="active" invisible="1"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <field name="note"
+                           placeholder="Anything worth knowing about how this company keeps this circuit."/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="stock_audit_circuit_view_search" model="ir.ui.view">
+        <field name="name">stock.audit.circuit.search</field>
+        <field name="model">stock.audit.circuit</field>
+        <field name="arch" type="xml">
+            <search string="Stock circuits">
+                <field name="name"/>
+                <field name="company_id"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_company" string="Company"
+                            context="{'group_by': 'company_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="stock_audit_circuit_action" model="ir.actions.act_window">
+        <field name="name">Stock circuits</field>
+        <field name="res_model">stock.audit.circuit</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_group_company': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Declare a stock circuit
+            </p>
+            <p>
+                A circuit ties together what a family of goods is bought into,
+                the change it makes to the stock and where it ends up in the
+                balance sheet. A shop declares one; a company that manufactures
+                declares one per family, because adding them together produces
+                a figure with no meaning.
+            </p>
+        </field>
+    </record>
+</odoo>

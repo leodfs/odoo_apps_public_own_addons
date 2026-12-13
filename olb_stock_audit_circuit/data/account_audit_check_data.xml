@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="reference_ias_2_cost" model="account.audit.reference">
+        <field name="code">IAS2-11</field>
+        <field name="name">Costs of purchase</field>
+        <field name="kind">standard</field>
+        <field name="citation">IAS 2.11</field>
+        <field name="summary">The cost of purchase comprises the price, the import duties and the transport and handling directly attributable to the acquisition. A cost left in an expense account is a cost missing from the stock.</field>
+    </record>
+
+    <record id="check_inventory_circuit_residue" model="account.audit.check">
+        <field name="code">ST-01</field>
+        <field name="name">Stock circuit residue</field>
+        <field name="branch_id" ref="olb_account_audit_engine.branch_inventory"/>
+        <field name="implementation">inventory_circuit_residue</field>
+        <field name="sequence">10</field>
+        <field name="severity">critical</field>
+        <field name="resolution">judgement</field>
+        <field name="temporal">balance</field>
+        <field name="affects_aggregate" eval="True"/>
+        <field name="reference_ids" eval="[(6, 0, [ref('reference_ias_2_cost')])]"/>
+        <field name="description">What was bought against the change it made to the stock, one circuit at a time, explained to the cent by cause: count results, receipts without a purchase order, revaluations by hand, linked costs not capitalised, bill lines that are not goods, receipts against their bills, moves through virtual locations, landed costs and entries by hand. Each cause names the check that fixes it. The closing entries of Accounting that reverse on the first day, and the closing adjustments of the audit, are not measured.</field>
+        <field name="closing_step">inventory</field>
+        <field name="responsible">accounting</field>
+    </record>
+
+    <record id="role_goods_in_transit" model="account.audit.role">
+        <field name="code">stock_audit_goods_in_transit</field>
+        <field name="name">Stock to be received</field>
+        <field name="sequence">300</field>
+        <field name="description">Goods bought and billed that the warehouse has not received yet. The closing adjustment of the order lines billed and not received presents them here at the close.</field>
+    </record>
+
+    <record id="role_unbilled_payables" model="account.audit.role">
+        <field name="code">stock_audit_unbilled_payables</field>
+        <field name="name">Bills to be received</field>
+        <field name="sequence">310</field>
+        <field name="description">The liability for goods received whose bill has not been issued or posted yet. The closing adjustment of the order lines received and not billed presents it here at the close, by supplier.</field>
+    </record>
+
+    <record id="check_inventory_circuit_documents" model="account.audit.check">
+        <field name="code">ST-10</field>
+        <field name="name">Stock circuit documents</field>
+        <field name="branch_id" ref="olb_account_audit_engine.branch_inventory"/>
+        <field name="implementation">inventory_circuit_documents</field>
+        <field name="sequence">11</field>
+        <field name="severity">warning</field>
+        <field name="resolution">judgement</field>
+        <field name="temporal">balance</field>
+        <field name="affects_aggregate" eval="False"/>
+        <field name="reference_ids" eval="[(6, 0, [ref('reference_ias_2_cost')])]"/>
+        <field name="description">The residue of each stock circuit (ST-01) taken down to its documents: the stock entries that hit a purchase account, grouped by category and by the account of the category that sent them there; the order lines received and not billed and billed and not received at the closing date, with their quantities and value; and the entries by hand on the purchases or the change in stock. It only reads. It proposes the reclassification of the stock entries (without reversal) and, at the close, the adjustments of the order lines, which reverse on the first day of the next month. Its findings do not add to the residue: they explain the one of ST-01.</field>
+        <field name="closing_step">inventory</field>
+        <field name="responsible">accounting</field>
+    </record>
+</odoo>

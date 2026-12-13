@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stock_audit_circuit_auditor,stock.audit.circuit.auditor,model_stock_audit_circuit,olb_account_audit_engine.group_account_audit_auditor,1,0,0,0
+access_stock_audit_circuit_manager,stock.audit.circuit.manager,model_stock_audit_circuit,account.group_account_manager,1,1,1,1
+access_stock_audit_circuit_stock_manager,stock.audit.circuit.stock.manager,model_stock_audit_circuit,stock.group_stock_manager,1,1,1,1
