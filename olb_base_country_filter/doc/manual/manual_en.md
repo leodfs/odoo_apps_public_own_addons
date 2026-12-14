@@ -40,7 +40,7 @@ It is installed automatically with the modules that depend on it, such as the Pe
 
 ## Configuration
 
-There is nothing to configure. What decides what each user sees is the **Country** of the company they are working in, set on the company: <span class="menu">Settings › Companies</span>, field **Country** of the address. A company without a country sees none of the fields declared for a country.
+There is nothing to configure. What decides what each user sees is the **Country** of the company they are working in, set on the company: <span class="menu">Settings › Users &amp; Companies › Companies</span>, field **Country** of the address. A company without a country sees none of the fields declared for a country.
 
 ## How it looks
 

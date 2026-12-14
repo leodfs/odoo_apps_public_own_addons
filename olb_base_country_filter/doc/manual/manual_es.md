@@ -40,7 +40,7 @@ Se instala automáticamente con los módulos que dependen de él, como el balanc
 
 ## Configuración
 
-No hay nada que configurar. Lo que decide qué ve cada usuario es el **País** de la compañía con la que trabaja, indicado en la compañía: <span class="menu">Ajustes › Compañías</span>, campo **País** de la dirección. Una compañía sin país no ve ninguno de los campos declarados para un país.
+No hay nada que configurar. Lo que decide qué ve cada usuario es el **País** de la compañía con la que trabaja, indicado en la compañía: <span class="menu">Ajustes › Usuarios y empresas › Empresas</span>, campo **País** de la dirección. Una compañía sin país no ve ninguno de los campos declarados para un país.
 
 ## Cómo se ve
 
