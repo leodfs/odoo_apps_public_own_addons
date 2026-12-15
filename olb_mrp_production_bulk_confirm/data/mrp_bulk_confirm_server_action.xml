@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_server_mrp_bulk_confirm" model="ir.actions.server">
+        <field name="name">Mass validation of manufacturing orders</field>
+        <field name="model_id" ref="mrp.model_mrp_production"/>
+        <field name="binding_model_id" ref="mrp.model_mrp_production"/>
+        <field name="group_ids" eval="[(4, ref('mrp.group_mrp_user'))]"/>
+        <field name="state">code</field>
+        <field name="code">
+action = records.action_confirm_and_plan_batch()
+        </field>
+    </record>
+</odoo>

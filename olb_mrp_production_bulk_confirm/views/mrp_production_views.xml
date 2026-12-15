@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- One click from the selection: confirm and plan the selected drafts.
+         An icon button: with a label the native bar overflows at 1366 px
+         and «Actions» covers the pager. -->
+    <record id="mrp_production_tree_view" model="ir.ui.view">
+        <field name="name">mrp.production.view.list.inherit.olb_mrp_production_bulk_confirm</field>
+        <field name="model">mrp.production</field>
+        <field name="inherit_id" ref="mrp.mrp_production_tree_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_confirm_and_plan_batch" type="object"
+                        icon="fa-check" title="Confirm and plan" aria-label="Confirm and plan"
+                        class="btn-primary"
+                        help="Confirm and plan every selected draft order. An order that fails stays in draft with the reason in its chatter; the others go on."
+                        groups="mrp.group_mrp_user"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,111 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* olb_mrp_production_bulk_confirm
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-27 12:00+0000\n"
+"PO-Revision-Date: 2026-10-27 12:00+0000\n"
+"Last-Translator: Olbrix\n"
+"Language-Team: Olbrix\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "%s order confirmed and planned"
+msgstr "%s orden confirmada y planificada"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "%s orders confirmed and planned"
+msgstr "%s órdenes confirmadas y planificadas"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "%s was not in draft"
+msgstr "%s no estaba en borrador"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "%s were not in draft"
+msgstr "%s no estaban en borrador"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "%s with an error"
+msgstr "%s con error"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "%s with errors"
+msgstr "%s con errores"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "Bulk confirmation"
+msgstr "Confirmación masiva"
+
+#. module: olb_mrp_production_bulk_confirm
+#: model_terms:ir.ui.view,arch_db:olb_mrp_production_bulk_confirm.mrp_production_tree_view
+msgid "Confirm and plan"
+msgstr "Confirmar y planificar"
+
+#. module: olb_mrp_production_bulk_confirm
+#: model_terms:ir.ui.view,arch_db:olb_mrp_production_bulk_confirm.mrp_production_tree_view
+msgid ""
+"Confirm and plan every selected draft order. An order that fails stays in "
+"draft with the reason in its chatter; the others go on."
+msgstr ""
+"Confirma y planifica cada orden en borrador seleccionada. Una orden que "
+"falla queda en borrador con el motivo en su historial; las demás siguen."
+
+#. module: olb_mrp_production_bulk_confirm
+#: model:ir.model.fields,field_description:olb_mrp_production_bulk_confirm.field_mrp_production__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "Error while confirming/planning: %s"
+msgstr "Error al confirmar/planificar: %s"
+
+#. module: olb_mrp_production_bulk_confirm
+#: model:ir.model.fields,field_description:olb_mrp_production_bulk_confirm.field_mrp_production__id
+msgid "ID"
+msgstr "ID"
+
+#. module: olb_mrp_production_bulk_confirm
+#: model:ir.model,name:olb_mrp_production_bulk_confirm.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "Orden de fabricación"
+
+#. module: olb_mrp_production_bulk_confirm
+#: model:ir.actions.server,name:olb_mrp_production_bulk_confirm.action_server_mrp_bulk_confirm
+msgid "Mass validation of manufacturing orders"
+msgstr "Validación masiva de órdenes de fabricación"
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "Order confirmed and planned in bulk."
+msgstr "Orden confirmada y planificada masivamente."
+
+#. module: olb_mrp_production_bulk_confirm
+#. odoo-python
+#: code:addons/olb_mrp_production_bulk_confirm/models/mrp_production.py:0
+msgid "See the error in the chatter of: %s"
+msgstr "Vea el error en el historial de: %s"
