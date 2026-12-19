@@ -16,9 +16,9 @@ class TestAuditCircuit(AccountTestInvoicingCommon):
         # another language must not change them.
         cls.env["res.lang"]._activate_lang("en_US")
         cls.env = cls.env(context=dict(cls.env.context, lang="en_US"))
-        # stock_valuation_edit_lock, when installed, reserves inventory adjustments
+        # olb_stock_valuation_edit_lock, when installed, reserves inventory adjustments
         # and manual costs to a guarded group: this test is not about it
-        with mute_logger("odoo.addons.stock_valuation_edit_lock.models.ir_config_parameter"):
+        with mute_logger("odoo.addons.olb_stock_valuation_edit_lock.models.ir_config_parameter"):
             cls.env["ir.config_parameter"].sudo().set_param(
                 "olb_stock.valuation_edit_lock_disabled", "True")
         cls.check = cls.env.ref(
