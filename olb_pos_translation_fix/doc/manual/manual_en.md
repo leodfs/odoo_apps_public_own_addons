@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 Some texts of the point of sale of Odoo 18.0 stay in English whatever the language of the cashier. Odoo writes them inside code where its translations never reach, or leaves them out of its translation files. In a shop that works in Spanish, cashiers see *Ok*, *No orders found* or *out* in the middle of screens that are otherwise in Spanish, and the same English words end up in the session log and in the labels of the cash statement.
 
-This module makes those texts translatable and ships their Spanish translation. It changes no behaviour of the point of sale: same buttons, same amounts, same records. It installs by itself with the point of sale.
+This module makes those texts translatable and ships their Spanish translation. It changes no behaviour of the point of sale: same buttons, same amounts, same records. Once it is among your modules, it installs by itself with the point of sale.
 
 ### What you get
 
@@ -48,7 +48,7 @@ Every point of sale that works in Spanish (es, es_419, es_PE), or in another lan
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository).</li>
 <li>Restart the Odoo server.</li>
-<li>Go to <span class="menu">Apps</span>, click <span class="menu">Update Apps List</span>, search for <strong>POS Translation Fix</strong> and click <span class="menu">Activate</span>. Once it is in your addons path, it installs by itself with the Point of Sale.</li>
+<li>Go to <span class="menu">Apps</span>, click <span class="menu">Update Apps List</span>, search for <strong>POS Translation Fix</strong> and click <span class="menu">Activate</span>. Once it is in your addons path, it installs by itself with the Point of Sale. Its free part, <em>POS Restaurant Translation Fix</em> (restaurant), does not come with the point of sale either: download it too if you use the restaurant; it installs itself as soon as it is in your addons path.</li>
 <li>Make sure Spanish is active (<span class="menu">Settings › Languages</span>): the translations of the module load into every active language they cover.</li>
 <li>Reload the point of sale in the browser of each till, so it loads the new texts.</li>
 </ol>

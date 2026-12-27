@@ -10,7 +10,7 @@ En un plan de cuentas que registra las compras y la variación de existencias en
 
 La cifra por sí sola no explica nada. Este módulo la convierte en una lista de causas, circuito por circuito, cada una con el chequeo que la corrige, y la lleva hasta los documentos: las líneas de compra recibidas y no facturadas y facturadas y no recibidas, los asientos de almacén que tocaron una cuenta de compras y los asientos manuales. Para las dos primeras prepara el ajuste de cierre; para la tercera, la reclasificación. Además le pregunta a cada empresa, una sola vez, si lleva un inventario permanente o periódico, para que ningún chequeo levante el total de las compras como diferencia donde eso es lo normal.
 
-Es la base gratuita de los chequeos de existencias de la auditoría de cierre (Account Audit Engine). Los chequeos de inventario (ST-02 y ST-03) vienen con **Stock Audit Inventory**, que se instala solo sobre este módulo y tiene su propio manual.
+Es la base gratuita de los chequeos de existencias de la auditoría de cierre (Account Audit Engine). Los chequeos de inventario (ST-02 y ST-03) vienen con **Stock Audit Inventory**, que se vende aparte, se instala solo sobre este módulo y tiene su propio manual.
 
 ### Qué incluye
 
@@ -45,7 +45,7 @@ Contadores que cierran el mes con un plan de cuentas que lleva las compras y la 
 
 ### Instalación
 
-Odoo lo instala solo en cuanto está instalado el último de Account Audit Engine y la valoración de inventario.
+Odoo Apps no lo descarga con los módulos que necesita: descárguelo junto con ellos (es gratuito). Una vez entre sus módulos, Odoo lo instala solo en cuanto está instalado el último de Account Audit Engine y la valoración de inventario.
 
 <ol class="steps">
 <li>Copie la carpeta del módulo en su ruta de addons personalizados (o agréguela a su repositorio de Odoo.sh), junto a los módulos que necesita, y reinicie el servidor de Odoo.</li>

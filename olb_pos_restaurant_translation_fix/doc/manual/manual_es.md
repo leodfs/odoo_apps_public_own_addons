@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 Cuando se edita el plano del restaurante en la caja, eliminar un piso pide una confirmación en una ventana cuyo título Odoo 18.0 escribe en inglés, *Removing floor Terraza*, sea cual sea el idioma del cajero. Odoo arma ese título dentro del código, adonde no llegan sus traducciones.
 
-Este módulo gratuito, la parte de restaurante de *POS Translation Fix*, hace traducible ese título e incluye su traducción al español. No cambia ningún comportamiento: la ventana, sus botones y la eliminación del piso funcionan igual. Se instala solo cuando el restaurante y *POS Translation Fix* están instalados.
+Este módulo gratuito, la parte de restaurante de *POS Translation Fix*, hace traducible ese título e incluye su traducción al español. No cambia ningún comportamiento: la ventana, sus botones y la eliminación del piso funcionan igual. Se instala solo cuando el restaurante y *POS Translation Fix* están instalados, siempre que esté entre tus módulos: descárgalo también.
 
 ### Qué incluye
 
@@ -38,7 +38,7 @@ Restaurantes, cafeterías y bares que trabajan en español con el punto de venta
 <ol class="steps">
 <li>Copia la carpeta del módulo y la de <em>POS Translation Fix</em> en tu ruta de addons personalizados (o añádelas a tu repositorio de Odoo.sh).</li>
 <li>Reinicia el servidor de Odoo.</li>
-<li>Ve a <span class="menu">Aplicaciones</span> y pulsa <span class="menu">Actualizar lista de aplicaciones</span>. El módulo se instala solo cuando el restaurante y <em>POS Translation Fix</em> están instalados; si no, busca <strong>POS Restaurant Translation Fix</strong> y pulsa <span class="menu">Activar</span>.</li>
+<li>Ve a <span class="menu">Aplicaciones</span> y pulsa <span class="menu">Actualizar lista de aplicaciones</span>. Odoo Apps no lo descarga con <em>POS Translation Fix</em>: descárgalo junto con él. Ya entre tus módulos, se instala solo cuando el restaurante y <em>POS Translation Fix</em> están instalados; si no, busca <strong>POS Restaurant Translation Fix</strong> y pulsa <span class="menu">Activar</span>.</li>
 <li>Comprueba que el español esté activo (<span class="menu">Ajustes › Idiomas</span>).</li>
 <li>Recarga el punto de venta en el navegador de cada caja, para que cargue el nuevo texto.</li>
 </ol>

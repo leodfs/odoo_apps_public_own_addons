@@ -15,6 +15,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 #. Copy the ``olb_pos_restaurant_translation_fix`` folder and
    ``olb_pos_translation_fix`` into your custom addons path, or add them to your
    Odoo.sh repository, and restart the server.
@@ -41,6 +44,9 @@ Español
 =======
 
 El título de la confirmación al eliminar un piso sale en español. El manual completo en español (PDF) está en ``doc/manual``.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

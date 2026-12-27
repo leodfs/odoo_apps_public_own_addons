@@ -10,7 +10,7 @@ In a chart of accounts that books purchases and the change in stock to separate 
 
 The figure on its own explains nothing. This module turns it into a list of causes, one circuit at a time, each one with the check that fixes it, and takes it down to the documents: the order lines received and not billed and billed and not received, the stock entries that hit a purchase account and the entries by hand. For the first two it prepares the closing adjustment; for the third, the reclassification. It also asks each company, once, whether it keeps a perpetual or a periodic inventory, so that no check raises the whole of the purchases as a difference where that is normal.
 
-It is the free base of the stock checks of the closing audit (Account Audit Engine). The inventory checks (ST-02 and ST-03) come with **Stock Audit Inventory**, which installs by itself on top of it and has its own manual.
+It is the free base of the stock checks of the closing audit (Account Audit Engine). The inventory checks (ST-02 and ST-03) come with **Stock Audit Inventory**, which is sold separately, installs by itself on top of it and has its own manual.
 
 ### What you get
 
@@ -45,7 +45,7 @@ Accountants who close the month on a chart that keeps purchases and the change i
 
 ### Installation
 
-Odoo installs it by itself the moment the last of Account Audit Engine and the stock valuation is installed.
+Odoo Apps does not download it with the modules it needs: download it together with them (it is free). Once it is among your modules, Odoo installs it by itself the moment the last of Account Audit Engine and the stock valuation is installed.
 
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository), next to the modules it needs, and restart the Odoo server.</li>

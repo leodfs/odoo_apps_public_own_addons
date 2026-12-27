@@ -12,13 +12,15 @@ Requirements
 * Odoo 18.0 Community or Enterprise (on premise or Odoo.sh)
 * Odoo apps: Inventory with stock valuation (stock_account)
 * Modules of the Closing Audit family it needs: Account Audit Engine
-* Free. Installed by itself with Account Audit Engine and the stock valuation
+* Free. Installed by itself with Account Audit Engine and the stock valuation when it is
+  among your modules: download it too
 
 Installation
 ============
 
-#. Copy the ``olb_stock_audit_circuit`` folder into your custom addons path, or add it to
-   your Odoo.sh repository, next to the modules it links, and restart the server.
+#. Download it together with the modules it links: Odoo Apps does not include it with
+   them. Copy the ``olb_stock_audit_circuit`` folder into your custom addons path, or add it
+   to your Odoo.sh repository, next to the modules it links, and restart the server.
 #. Odoo installs it by itself when the last of the modules it links is installed. If
    they were already installed, go to **Apps**, click **Update Apps List**, search for
    *Stock Audit Circuit* and click **Activate**.
