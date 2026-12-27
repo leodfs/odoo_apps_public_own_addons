@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="report_invoice_ticket_format" inherit_id="olb_pos_ticket_format.report_invoice_ticket_format">
+        <xpath expr="//div[hasclass('invoice-ticket__pos-tracking-number')]" position="after">
+            <div t-if="len(pos_orders) >= 1 and pos_orders[0].customer_count" class="invoice-ticket__pos-customer-count">
+                <span class="invoice-ticket__bold-text">Number of guests:</span><span t-esc="pos_orders[0].customer_count"/>
+            </div>
+            <div t-if="len(pos_orders) >= 1 and pos_orders[0].table_id and len(pos_orders) >= 1 and pos_orders[0].table_id.floor_id" class="invoice-ticket__pos-floor-name">
+                <span class="invoice-ticket__bold-text">Floor:</span><span t-esc="pos_orders[0].table_id.floor_id.name"/>
+            </div>
+            <div t-if="len(pos_orders) >= 1 and pos_orders[0].table_id" class="invoice-ticket__pos-table-name">
+                <span class="invoice-ticket__bold-text">Table:</span><span t-esc="pos_orders[0].table_id.table_number"/>
+            </div>
+        </xpath>
+    </template>
+
+</odoo>

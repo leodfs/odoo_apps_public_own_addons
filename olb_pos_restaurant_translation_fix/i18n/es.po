@@ -1,0 +1,23 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* olb_pos_restaurant_translation_fix
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-30 12:00+0000\n"
+"PO-Revision-Date: 2026-10-30 12:00+0000\n"
+"Last-Translator: Olbrix\n"
+"Language-Team: Olbrix\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: olb_pos_restaurant_translation_fix
+#. odoo-javascript
+#: code:addons/olb_pos_restaurant_translation_fix/static/src/app/floor_screen/floor_screen.js:0
+msgid "Removing floor %s"
+msgstr "Eliminar la sala %s"
