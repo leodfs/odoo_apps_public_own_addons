@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="olb_pos_settle_due_reprint.TicketScreen" t-inherit="point_of_sale.TicketScreen" t-inherit-mode="extension">
+        <!-- The native placeholder is shown both when no order is selected and
+             when the selected order has no product lines. Settlements made in
+             18.0 have none, so keep the placeholder for the first case only. -->
+        <xpath expr="//CenteredIcon[@icon=&quot;'fa-shopping-cart fa-4x'&quot;]" position="attributes">
+            <attribute name="t-if">!this.pos.scanning and !(_selectedSyncedOrder and isOrderSynced)</attribute>
+        </xpath>
+        <!-- A paid order without product lines: its customer, reference and
+             amount, with the native Details and Print Receipt buttons. -->
+        <xpath expr="//CenteredIcon[@icon=&quot;'fa-shopping-cart fa-4x'&quot;]" position="before">
+            <div t-if="!this.pos.scanning and _selectedSyncedOrder and isOrderSynced"
+                 class="o_pos_settle_due_reprint d-flex flex-column justify-content-center align-items-center gap-3 p-3 h-100 bg-100 rounded">
+                <i class="fa fa-file-text-o fa-3x text-muted" aria-hidden="true"/>
+                <div class="text-center">
+                    <div class="fw-bolder fs-5" t-esc="_selectedSyncedOrder.getPartner()?.name or ''"/>
+                    <div class="text-muted" t-esc="_selectedSyncedOrder.pos_reference or _selectedSyncedOrder.name"/>
+                    <div class="fs-4 fw-bolder mt-2" t-esc="env.utils.formatCurrency(this.getSettledAmount(_selectedSyncedOrder))"/>
+                </div>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <button class="edit-order-payment control-button btn btn-secondary btn-lg lh-lg"
+                            t-on-click="() => this.pos.orderDetails(_selectedSyncedOrder)">
+                        <i class="fa fa-pencil-square-o me-1"/>Details
+                    </button>
+                    <button class="o_pos_settle_due_print control-button btn btn-secondary btn-lg lh-lg"
+                            t-on-click="() => doPrint.call(_selectedSyncedOrder)">
+                        <i t-attf-class="fa {{ doPrint.status === 'loading' ? 'fa-fw fa-spin fa-circle-o-notch' : 'fa-print' }} me-1"/>Print Receipt
+                    </button>
+                </div>
+            </div>
+        </xpath>
+    </t>
+
+</templates>

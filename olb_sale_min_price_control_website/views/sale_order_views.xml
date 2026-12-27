@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_order_form" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.olb_sale_min_price_control_website</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="website_sale.sale_order_view_form"/>
+        <field name="arch" type="xml">
+            <field name="team_id" position="after">
+                <field name="min_price_web_checkout" invisible="not website_id"/>
+            </field>
+        </field>
+    </record>
+
+</odoo>

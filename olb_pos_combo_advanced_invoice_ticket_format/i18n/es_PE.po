@@ -1,0 +1,55 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* olb_pos_combo_advanced_invoice_ticket_format
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-12 00:00+0000\n"
+"PO-Revision-Date: 2026-10-12 00:00+0000\n"
+"Last-Translator: Olbrix\n"
+"Language-Team: Olbrix\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: olb_pos_combo_advanced_invoice_ticket_format
+#: model:ir.model,name:olb_pos_combo_advanced_invoice_ticket_format.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ajustes de configuración"
+
+#. module: olb_pos_combo_advanced_invoice_ticket_format
+#: model:ir.model.fields,field_description:olb_pos_combo_advanced_invoice_ticket_format.field_pos_config__display_name
+#: model:ir.model.fields,field_description:olb_pos_combo_advanced_invoice_ticket_format.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: olb_pos_combo_advanced_invoice_ticket_format
+#: model:ir.model.fields,field_description:olb_pos_combo_advanced_invoice_ticket_format.field_pos_config__hide_combo_components_invoice
+#: model:ir.model.fields,field_description:olb_pos_combo_advanced_invoice_ticket_format.field_res_config_settings__pos_hide_combo_components_invoice
+#: model_terms:ir.ui.view,arch_db:olb_pos_combo_advanced_invoice_ticket_format.res_config_settings_view_form
+msgid "Hide Combo Components on Invoice"
+msgstr "Ocultar componentes del combo en la factura"
+
+#. module: olb_pos_combo_advanced_invoice_ticket_format
+#: model:ir.model.fields,field_description:olb_pos_combo_advanced_invoice_ticket_format.field_pos_config__id
+#: model:ir.model.fields,field_description:olb_pos_combo_advanced_invoice_ticket_format.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: olb_pos_combo_advanced_invoice_ticket_format
+#: model:ir.model,name:olb_pos_combo_advanced_invoice_ticket_format.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configuración del punto de venta"
+
+#. module: olb_pos_combo_advanced_invoice_ticket_format
+#: model_terms:ir.ui.view,arch_db:olb_pos_combo_advanced_invoice_ticket_format.res_config_settings_view_form
+msgid ""
+"The invoice ticket shows the combo and its charged choices, not the choices "
+"included at 0. They stay on the invoice, its entries and the stock move"
+msgstr ""
+"El ticket de factura muestra el combo y sus opciones cobradas, no las "
+"incluidas a 0. Siguen en la factura, sus asientos y el movimiento de "
+"inventario"

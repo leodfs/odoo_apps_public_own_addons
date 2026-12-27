@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_ticket_figures" inherit_id="olb_pos_session_report_ticket.report_ticket_figures">
+        <xpath expr="//div[hasclass('session-section')][last()]" position="after">
+            <div class="session-section credit-collections" t-if="data.get('credit_collections')">
+                <div class="session-subtitle">CREDIT COLLECTIONS</div>
+                <table class="session-table">
+                    <t t-foreach="data['credit_collections']" t-as="row">
+                        <tr class="session-table__row">
+                            <td class="session-table__cell" colspan="2"><span t-esc="row['document']"/> · <span t-esc="row['partner']"/></td>
+                        </tr>
+                        <tr class="session-table__row" t-foreach="row['methods'] or [{'name': '', 'amount': row['amount']}]" t-as="method">
+                            <td class="session-table__cell" t-esc="method['name'].upper()"/>
+                            <td class="text-end session-table__cell"><t t-call="olb_pos_session_report_ticket.report_ticket_amount"><t t-set="amount" t-value="method['amount']"/></t></td>
+                        </tr>
+                    </t>
+                    <tr class="session-table__row session-table__row--total">
+                        <td class="session-table__cell">TOTAL</td>
+                        <td class="text-end session-table__cell"><t t-call="olb_pos_session_report_ticket.report_ticket_amount"><t t-set="amount" t-value="data['credit_collections_total']"/></t></td>
+                    </tr>
+                </table>
+            </div>
+        </xpath>
+    </template>
+</odoo>

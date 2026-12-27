@@ -1,0 +1,42 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* olb_pos_order_line_pricelist_channel
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 19:20+0000\n"
+"PO-Revision-Date: 2026-12-20 19:20+0000\n"
+"Last-Translator: Olbrix\n"
+"Language-Team: Olbrix\n"
+"Language: es_419\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: olb_pos_order_line_pricelist_channel
+#: model:ir.model.fields,field_description:olb_pos_order_line_pricelist_channel.field_pos_order_line__display_name
+msgid "Display Name"
+msgstr "Nombre en pantalla"
+
+#. module: olb_pos_order_line_pricelist_channel
+#: model:ir.model.fields,field_description:olb_pos_order_line_pricelist_channel.field_pos_order_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: olb_pos_order_line_pricelist_channel
+#: model:ir.model,name:olb_pos_order_line_pricelist_channel.model_pos_order_line
+msgid "Point of Sale Order Lines"
+msgstr "Líneas de orden del Punto de venta"
+
+#. module: olb_pos_order_line_pricelist_channel
+#. odoo-python
+#: code:addons/olb_pos_order_line_pricelist_channel/models/pos_order.py:0
+msgid ""
+"These lines came with a pricelist that does not sell their product; their "
+"price was kept and the pricelist removed:"
+msgstr ""
+"Estas líneas llegaron con una lista de precios que no vende su producto; se "
+"conservó su precio y se quitó la lista:"

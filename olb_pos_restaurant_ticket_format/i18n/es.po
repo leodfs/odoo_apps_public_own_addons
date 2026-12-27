@@ -1,0 +1,31 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* olb_pos_restaurant_ticket_format
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-13 02:42+0000\n"
+"PO-Revision-Date: 2026-10-13 02:42+0000\n"
+"Last-Translator: Olbrix\n"
+"Language-Team: Olbrix\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: olb_pos_restaurant_ticket_format
+#: model_terms:ir.ui.view,arch_db:olb_pos_restaurant_ticket_format.report_invoice_ticket_format
+msgid "<span class=\"invoice-ticket__bold-text\">Floor:</span>"
+msgstr "<span class=\"invoice-ticket__bold-text\">Piso:</span>"
+
+#. module: olb_pos_restaurant_ticket_format
+#: model_terms:ir.ui.view,arch_db:olb_pos_restaurant_ticket_format.report_invoice_ticket_format
+msgid "<span class=\"invoice-ticket__bold-text\">Number of guests:</span>"
+msgstr "<span class=\"invoice-ticket__bold-text\">Número de comensales:</span>"
+
+#. module: olb_pos_restaurant_ticket_format
+#: model_terms:ir.ui.view,arch_db:olb_pos_restaurant_ticket_format.report_invoice_ticket_format
+msgid "<span class=\"invoice-ticket__bold-text\">Table:</span>"
+msgstr "<span class=\"invoice-ticket__bold-text\">Mesa:</span>"

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="olb_pos_preparation_display_translation_fix.PrepDisplay" t-inherit="pos_enterprise.PrepDisplay" t-inherit-mode="extension">
+        <xpath expr="//t[@t-set='time_filters']" position="attributes">
+            <attribute name="t-value">timeFilters</attribute>
+        </xpath>
+    </t>
+</templates>

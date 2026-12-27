@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- The layers newest first, with the cost each one left -->
+    <record id="stock_kardex_layer_view_list_cost" model="ir.ui.view">
+        <field name="name">stock.kardex.layer.list.cost.history</field>
+        <field name="model">stock.kardex.layer</field>
+        <field name="inherit_id" ref="olb_stock_product_cost_change_log.stock_kardex_layer_view_list"/>
+        <field name="mode">primary</field>
+        <field name="arch" type="xml">
+            <list position="attributes">
+                <attribute name="default_order">accounting_date desc, id desc</attribute>
+            </list>
+            <field name="standard_price" position="attributes">
+                <attribute name="optional">show</attribute>
+            </field>
+        </field>
+    </record>
+
+    <!-- The manual changes of the valuation cost Odoo keeps -->
+    <record id="product_value_view_list_cost" model="ir.ui.view">
+        <field name="name">product.value.list.cost.history</field>
+        <field name="model">product.value</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" default_order="date desc, id desc">
+                <field name="date"/>
+                <field name="product_id"/>
+                <field name="value" string="New Cost"/>
+                <field name="description" optional="show"/>
+                <field name="user_id" widget="many2one_avatar_user" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="currency_id" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="product_template_form_view" model="ir.ui.view">
+        <field name="name">product.template.form.inherit.olb_product_purchase_cost_history_kardex</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="olb_product_purchase_cost_history.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <button name="action_open_purchase_cost_history" position="before">
+                <button name="action_open_valuation_cost_history" type="object"
+                        class="btn btn-secondary btn-sm" icon="fa-cubes"
+                        string="Valuation History"
+                        groups="stock.group_stock_manager,account.group_account_readonly"/>
+                <button name="action_open_valuation_cost_changes" type="object"
+                        class="btn btn-secondary btn-sm" icon="fa-pencil-square-o"
+                        string="Valuation Cost Changes"
+                        groups="stock.group_stock_manager"/>
+            </button>
+        </field>
+    </record>
+
+</odoo>

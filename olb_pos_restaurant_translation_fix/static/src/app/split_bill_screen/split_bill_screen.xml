@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <!-- The label of the back button was a string expression (' Back'). -->
+    <t t-name="olb_pos_restaurant_translation_fix.SplitBillScreen" t-inherit="pos_restaurant.SplitBillScreen" t-inherit-mode="extension">
+        <xpath expr="//button[hasclass('back-button')]/t[@t-esc]" position="replace">
+            <span t-if="!this.ui.isSmall" class="ms-1">Back</span>
+        </xpath>
+    </t>
+</templates>

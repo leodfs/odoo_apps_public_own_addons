@@ -1,0 +1,50 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* olb_pos_hr_preparation_display_kitchen_analysis
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-25 19:44+0000\n"
+"PO-Revision-Date: 2026-10-25 19:44+0000\n"
+"Last-Translator: Olbrix\n"
+"Language-Team: Olbrix\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: olb_pos_hr_preparation_display_kitchen_analysis
+#: model:ir.model.fields,field_description:olb_pos_hr_preparation_display_kitchen_analysis.field_pos_prep_order__display_name
+#: model:ir.model.fields,field_description:olb_pos_hr_preparation_display_kitchen_analysis.field_pos_prep_stage_history__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: olb_pos_hr_preparation_display_kitchen_analysis
+#: model_terms:ir.ui.view,arch_db:olb_pos_hr_preparation_display_kitchen_analysis.view_pos_pdis_order_search
+#: model_terms:ir.ui.view,arch_db:olb_pos_hr_preparation_display_kitchen_analysis.view_pos_pdis_stage_history_search
+msgid "Employee"
+msgstr "Empleado"
+
+#. module: olb_pos_hr_preparation_display_kitchen_analysis
+#: model:ir.model.fields,field_description:olb_pos_hr_preparation_display_kitchen_analysis.field_pos_prep_order__id
+#: model:ir.model.fields,field_description:olb_pos_hr_preparation_display_kitchen_analysis.field_pos_prep_stage_history__id
+msgid "ID"
+msgstr "ID"
+
+#. module: olb_pos_hr_preparation_display_kitchen_analysis
+#: model:ir.model,name:olb_pos_hr_preparation_display_kitchen_analysis.model_pos_prep_stage_history
+msgid "Kitchen Order Stage History"
+msgstr "Historial de etapas de los pedidos de cocina"
+
+#. module: olb_pos_hr_preparation_display_kitchen_analysis
+#: model:ir.model,name:olb_pos_hr_preparation_display_kitchen_analysis.model_pos_prep_order
+msgid "Pos Preparation Order"
+msgstr "Orden de preparación del TPV"
+
+#. module: olb_pos_hr_preparation_display_kitchen_analysis
+#: model:ir.model.fields,field_description:olb_pos_hr_preparation_display_kitchen_analysis.field_pos_prep_order__employee_id
+#: model:ir.model.fields,field_description:olb_pos_hr_preparation_display_kitchen_analysis.field_pos_prep_stage_history__employee_id
+msgid "Responsible Employee"
+msgstr "Empleado responsable"

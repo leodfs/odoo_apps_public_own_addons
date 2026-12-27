@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.olb_pos_combo_advanced_invoice_ticket_format</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="point_of_sale.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='pos_bills_and_receipts_section']" position="inside">
+                <setting id="pos_hide_combo_components_invoice" string="Hide Combo Components on Invoice"
+                    help="The invoice ticket shows the combo and its charged choices, not the choices included at 0. They stay on the invoice, its entries and the stock move">
+                    <field name="pos_hide_combo_components_invoice"/>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

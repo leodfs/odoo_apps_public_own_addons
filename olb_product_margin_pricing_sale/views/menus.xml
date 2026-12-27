@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_product_margin_level"
+              name="Margin Levels"
+              parent="sale.prod_config_main"
+              action="olb_product_margin_pricing.action_product_margin_level"
+              groups="olb_product_margin_pricing.group_margin_manager"
+              sequence="40"/>
+
+    <menuitem id="menu_product_margin_line"
+              name="Product Margins"
+              parent="sale.product_menu_catalog"
+              action="olb_product_margin_pricing.action_product_margin_line"
+              groups="olb_product_hide_price_cost.group_show_product_cost"
+              sequence="30"/>
+
+</odoo>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <!-- The label of the number of guests was a string expression ('Guest: '):
+         the same text, as a translatable one. -->
+    <t t-name="olb_pos_restaurant_translation_fix.OrderChangeReceipt" t-inherit="point_of_sale.OrderChangeReceipt" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('pos-customer-info')][@t-if='data.customer_count']/t" position="replace">
+            <t>Guest:</t><t t-out="' ' + data.customer_count"/>
+        </xpath>
+    </t>
+</templates>

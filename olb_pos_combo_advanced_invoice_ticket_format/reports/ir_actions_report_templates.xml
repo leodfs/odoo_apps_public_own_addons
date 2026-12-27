@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- The choices included in the combo (at 0) are left out of the ticket;
+         a charged choice is kept, since it is billed. -->
+    <template id="report_invoice_ticket_format" inherit_id="olb_invoice_ticket_format.report_invoice_ticket_format">
+        <xpath expr="//t[@t-foreach='invoice_line_ids']" position="before">
+            <t t-set="pos_orders_combo" t-value="o.sudo().pos_order_ids"/>
+            <t t-if="any(pos_orders_combo.config_id.mapped('hide_combo_components_invoice'))">
+                <t t-set="combo_component_product_ids" t-value="pos_orders_combo.lines.filtered('combo_parent_id').product_id.ids"/>
+                <t t-set="invoice_line_ids" t-value="invoice_line_ids.filtered(lambda line: not (line.product_id.id in combo_component_product_ids and line.price_subtotal == 0))"/>
+            </t>
+        </xpath>
+    </template>
+
+</odoo>
