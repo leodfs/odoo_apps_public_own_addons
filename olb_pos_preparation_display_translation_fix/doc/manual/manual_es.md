@@ -26,7 +26,7 @@ Este módulo gratuito muestra esos textos en el idioma del usuario de la pantall
 | Aplicaciones necesarias | La pantalla de preparación del punto de venta (`pos_enterprise`, de Odoo Enterprise) y el gratuito *POS Translation Fix* |
 | Idiomas | Español (es, es_419, es_PE). Otros idiomas a pedido. |
 
-El módulo **se instala solo** cuando la pantalla de preparación y *POS Translation Fix* están instalados. Para instalarlo a mano: copia la carpeta del módulo en tu ruta de addons personalizados, reinicia el servidor y, en <span class="menu">Aplicaciones</span>, pulsa <span class="menu">Actualizar lista de aplicaciones</span>, busca **POS Preparation Display Translation Fix** y pulsa <span class="menu">Activar</span>.
+Es gratuito, pero Odoo Apps no lo descarga con *POS Translation Fix*: descárgalo junto con él. Ya entre tus módulos, **se instala solo** cuando la pantalla de preparación y *POS Translation Fix* están instalados. Si ya lo estaban antes de que llegara, instálalo a mano: copia la carpeta del módulo en tu ruta de addons personalizados, reinicia el servidor y, en <span class="menu">Aplicaciones</span>, pulsa <span class="menu">Actualizar lista de aplicaciones</span>, busca **POS Preparation Display Translation Fix** y pulsa <span class="menu">Activar</span>.
 
 No hay nada que configurar. La pantalla usa el idioma del usuario que la abre: ponlo en español en <span class="menu">Ajustes › Usuarios</span> (o en sus preferencias).
 

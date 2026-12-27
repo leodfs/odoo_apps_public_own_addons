@@ -21,11 +21,17 @@ Requirements
 * Odoo apps: Sales
 * Modules: Margin Pricing and Product Purchase Cost History
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 Español
 =======
 
 Puente técnico que se instala solo con *Ventas* y *Precios por margen*: agrega los niveles
 de margen a la configuración de Ventas y los márgenes de productos a su menú de productos.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

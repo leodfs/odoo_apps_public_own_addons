@@ -17,6 +17,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 Installed by itself when both modules are installed. If they were already installed, go to
 **Apps**, click **Update Apps List**, search for *Product Purchase Cost History - Kardex*
 and click **Activate**.
@@ -37,6 +40,9 @@ Puente entre el historial de costos de compra y el kardex: un botón **Historial
 valoración** en la pestaña **Historial de costos** del producto abre sus capas del kardex,
 y **Cambios del costo de valoración** abre los cambios manuales del costo que guarda Odoo.
 Traducido al español (es, es_419, es_PE), con manual en español en ``doc/manual``.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

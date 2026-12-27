@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 With **Sale Order Line Pricelist**, each line of a quotation can have its own pricelist. With **POS Order Line Pricelist**, the same at the register. Many stores prepare the quotation in Sales and settle it at the counter (*Quotation/Order › Settle the order*).
 
-Without this bridge, the point of sale order that settles the quotation would lose the pricelist of each line, and the sales analysis would group only quotations by line pricelist, not the register. This bridge, which installs itself with both modules and the link between Sales and the point of sale:
+Without this bridge, the point of sale order that settles the quotation would lose the pricelist of each line, and the sales analysis would group only quotations by line pricelist, not the register. This free bridge, which installs itself with both modules and the link between Sales and the point of sale when it is among your modules:
 
 * makes **each line settled at the register keep the pricelist** it was priced with in the quotation;
 * adds the register to the **Line Pricelist** analysis of <span class="menu">Sales › Reporting</span>, next to quotations and sales orders.
@@ -19,7 +19,7 @@ Without this bridge, the point of sale order that settles the quotation would lo
 |---|---|
 | The quotation keeps its pricelists | When a quotation is settled at the register, each line of the point of sale order takes the pricelist of its sales line. |
 | One analysis | **Line Pricelist** in the sales analysis also gives the pricelist of each line sold at the register (its own or that of its order). |
-| Nothing to set up | Installs itself with Sale Order Line Pricelist, POS Order Line Pricelist and Point of Sale - Sales. No field, menu or setting of its own. |
+| Nothing to set up | Installs itself with Sale Order Line Pricelist, POS Order Line Pricelist and Point of Sale - Sales when it is among your modules: download it too. No field, menu or setting of its own. |
 
 ## Requirements and installation
 
@@ -31,7 +31,7 @@ Without this bridge, the point of sale order that settles the quotation would lo
 | Required modules | Sale Order Line Pricelist, POS Order Line Pricelist, Point of Sale - Sales (*pos_sale*) |
 | Languages | English, Spanish. Other languages on request. |
 
-The module installs itself as soon as the required modules are installed. To install it by hand:
+It is free, but Odoo Apps does not download it with the required modules: download it together with them. Once it is among your modules, it installs itself as soon as they are installed. If they already were before it arrived, install it by hand:
 
 <ol class="steps">
 <li>Copy the module folder into your addons path (or add it to your Odoo.sh repository).</li>

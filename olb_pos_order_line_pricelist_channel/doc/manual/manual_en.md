@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 With **POS Pricelist Channel**, a pricelist marked **Only Sell Its Products** sells only the products its rules reach: the Rappi pricelist for hydration, the lantern and the socks; the PedidosYa one for clothing. With **POS Order Line Pricelist**, the cashier chooses the pricelist of each line.
 
-Together, without this bridge, the comparison of a line would offer the Rappi pricelist for a sleeping bag Rappi does not sell. This bridge, which installs itself with both modules, applies the rules of the channel to the pricelist of each line.
+Together, without this bridge, the comparison of a line would offer the Rappi pricelist for a sleeping bag Rappi does not sell. This free bridge, which installs itself with both modules when it is among yours, applies the rules of the channel to the pricelist of each line.
 
 ### What you get
 
@@ -18,7 +18,7 @@ Together, without this bridge, the comparison of a line would offer the Rappi pr
 | The same rules as the product screen | The register uses the rules POS Pricelist Channel applies to show the products, also offline. |
 | Checked on the server | A line that arrives with such a pricelist for a product it does not sell (data changed while offline, a crafted call) keeps its price, which is already charged, loses the pricelist, and the order says so in its history. |
 | Refunds | A refund keeps the pricelist of the line it gives back, even if the rule is gone since. |
-| Nothing to install by hand | Installs itself with POS Order Line Pricelist and POS Pricelist Channel. No field, menu or setting of its own. |
+| Nothing to install by hand | Installs itself with POS Order Line Pricelist and POS Pricelist Channel when it is among your modules: download it too. No field, menu or setting of its own. |
 
 ## Requirements and installation
 
@@ -30,7 +30,7 @@ Together, without this bridge, the comparison of a line would offer the Rappi pr
 | Required modules | POS Order Line Pricelist, POS Pricelist Channel |
 | Languages | English, Spanish. Other languages on request. |
 
-The module installs itself as soon as both modules are installed. To install it by hand:
+It is free, but Odoo Apps does not download it with the two modules: download it together with them. Once it is among your modules, it installs itself as soon as both are installed. If they already were before it arrived, install it by hand:
 
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository).</li>

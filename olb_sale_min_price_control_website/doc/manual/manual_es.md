@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 En modo restrictivo, *Control de precio mínimo en ventas* detiene toda cotización debajo del precio mínimo hasta que un usuario autorizado apruebe sus precios. Una tienda en línea no puede esperar eso: el cliente paga en el momento, a los precios de la tienda, que puso la propia empresa en sus listas de precios (una promoción, un precio de tienda más bajo que el de lista).
 
-Este enlace gratuito, que se instala solo con *Control de precio mínimo en ventas* y *Comercio electrónico*, deja que la tienda venda a sus precios y hace revisar después las órdenes debajo del mínimo. Cualquier cambio que haga un vendedor desde el backend vuelve a activar el control.
+Este enlace gratuito, que se instala solo con *Control de precio mínimo en ventas* y *Comercio electrónico* cuando está entre tus módulos, deja que la tienda venda a sus precios y hace revisar después las órdenes debajo del mínimo. Cualquier cambio que haga un vendedor desde el backend vuelve a activar el control.
 
 ### Qué incluye
 
@@ -30,6 +30,8 @@ Este enlace gratuito, que se instala solo con *Control de precio mínimo en vent
 | Se instala solo con | Control de precio mínimo en ventas y Comercio electrónico |
 | Precio | Gratis |
 | Idiomas | Inglés y español. Otros idiomas a pedido. |
+
+Odoo Apps no lo descarga con los módulos que enlaza: descárgalo junto con ellos (es gratuito). Una vez entre tus módulos, Odoo lo instala solo en cuanto están instalados.
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o súbela a tu repositorio de Odoo.sh), junto a Sale Minimum Price Control, y reinicia el servidor de Odoo.</li>
@@ -91,7 +93,7 @@ Una vez aprobados los precios (botón **Aprobar precios**), el cliente paga y la
 ## Preguntas frecuentes
 
 **¿Tengo que instalarlo?**
-No. Odoo lo instala solo cuando Control de precio mínimo en ventas y Comercio electrónico están instalados.
+No, pero tienes que descargarlo: Odoo Apps no lo trae con los módulos que enlaza. Una vez entre tus módulos, Odoo lo instala solo cuando Control de precio mínimo en ventas y Comercio electrónico están instalados.
 
 **¿Y si quiero que la tienda nunca venda debajo del mínimo?**
 Mantén los precios de las listas de la tienda en el mínimo o por encima. Las actividades de revisión te avisan cuando una promoción baja de él.

@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 Two texts of the restaurant of the point of sale of Odoo 19.0 stay in English whatever the language of the cashier: the label of the guests on the kitchen ticket (*Guest:*) and the back button of the bill splitting screen (*Back*). Odoo writes them inside code, where its translations never reach.
 
-This free module, the restaurant part of *POS Translation Fix*, makes those texts translatable and ships their Spanish translation. It changes no behaviour: the kitchen ticket and the bill splitting work as before. It installs by itself when the restaurant and *POS Translation Fix* are installed.
+This free module, the restaurant part of *POS Translation Fix*, makes those texts translatable and ships their Spanish translation. It changes no behaviour: the kitchen ticket and the bill splitting work as before. It installs by itself when the restaurant and *POS Translation Fix* are installed, as long as it is among your modules: download it too.
 
 ### What you get
 
@@ -39,7 +39,7 @@ Restaurants, cafés and bars that work in Spanish with the point of sale, its ki
 <ol class="steps">
 <li>Copy the module folder and <em>POS Translation Fix</em> into your custom addons path (or add them to your Odoo.sh repository).</li>
 <li>Restart the Odoo server.</li>
-<li>Go to <span class="menu">Apps</span> and click <span class="menu">Update Apps List</span>. The module installs by itself once the restaurant and <em>POS Translation Fix</em> are installed; otherwise search for <strong>POS Restaurant Translation Fix</strong> and click <span class="menu">Activate</span>.</li>
+<li>Go to <span class="menu">Apps</span> and click <span class="menu">Update Apps List</span>. Odoo Apps does not download it with <em>POS Translation Fix</em>: download it together with it. Once it is among your modules, it installs by itself once the restaurant and <em>POS Translation Fix</em> are installed; otherwise search for <strong>POS Restaurant Translation Fix</strong> and click <span class="menu">Activate</span>.</li>
 <li>Make sure Spanish is active (<span class="menu">Settings › Languages</span>).</li>
 <li>Reload the point of sale in the browser of each till, so it loads the new texts.</li>
 </ol>

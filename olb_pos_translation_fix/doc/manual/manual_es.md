@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 Algunos textos del punto de venta de Odoo 19.0 se quedan en inglés, sea cual sea el idioma del cajero. Odoo los escribe dentro del código, donde sus traducciones nunca llegan, o los deja fuera de sus archivos de traducción. En una tienda que trabaja en español, los cajeros ven *No orders found*, *: Add* u *out* en medio de pantallas que están en español, y esas mismas palabras en inglés terminan en el registro de la sesión y en las etiquetas del extracto de efectivo.
 
-Este módulo hace que esos textos se puedan traducir y trae su traducción al español. No cambia el funcionamiento del punto de venta: los mismos botones, los mismos montos, los mismos registros. Se instala solo junto con el punto de venta.
+Este módulo hace que esos textos se puedan traducir y trae su traducción al español. No cambia el funcionamiento del punto de venta: los mismos botones, los mismos montos, los mismos registros. Una vez entre sus módulos, se instala solo junto con el punto de venta.
 
 ### Qué incluye
 
@@ -46,7 +46,7 @@ Todo punto de venta que trabaje en español (es, es_419, es_PE), o en otro idiom
 <ol class="steps">
 <li>Copie la carpeta del módulo en su ruta de addons personalizados (o agréguela a su repositorio de Odoo.sh).</li>
 <li>Reinicie el servidor de Odoo.</li>
-<li>Vaya a <span class="menu">Aplicaciones</span>, haga clic en <span class="menu">Actualizar lista de aplicaciones</span>, busque <strong>POS Translation Fix</strong> y haga clic en <span class="menu">Activar</span>. Una vez en su ruta de addons, se instala solo junto con el Punto de Venta.</li>
+<li>Vaya a <span class="menu">Aplicaciones</span>, haga clic en <span class="menu">Actualizar lista de aplicaciones</span>, busque <strong>POS Translation Fix</strong> y haga clic en <span class="menu">Activar</span>. Una vez en su ruta de addons, se instala solo junto con el Punto de Venta. Sus partes gratuitas, <em>POS Restaurant Translation Fix</em> (restaurante) y <em>POS Preparation Display Translation Fix</em> (pantalla de preparación), tampoco vienen con el punto de venta: descárguelas también si usa esas aplicaciones; se instalan solas en cuanto están en su ruta de addons.</li>
 <li>Verifique que el español esté activo (<span class="menu">Ajustes › Idiomas</span>): las traducciones del módulo se cargan en cada idioma activo que cubren.</li>
 <li>Recargue el punto de venta en el navegador de cada caja, para que cargue los textos nuevos.</li>
 </ol>

@@ -28,6 +28,8 @@ edition: Community y Enterprise
 | Precio | Gratis |
 | Idiomas | Inglés y español. Otros idiomas a pedido. |
 
+Odoo Apps no lo descarga con los módulos que enlaza: descárgalo junto con ellos (es gratuito). Una vez entre tus módulos, Odoo lo instala solo en cuanto están instalados.
+
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o súbela a tu repositorio de Odoo.sh), junto a los dos módulos que enlaza, y reinicia el servidor de Odoo.</li>
 <li>Si los dos módulos ya estaban instalados antes de copiar la carpeta, ve a <span class="menu">Aplicaciones</span>, haz clic en <span class="menu">Actualizar lista de aplicaciones</span>, busca <strong>Sale Minimum Price Control - Line Pricelist</strong> y haz clic en <span class="menu">Activar</span> una vez.</li>
@@ -57,7 +59,7 @@ Las aprobaciones funcionan igual: una lista que baja el precio neto de una líne
 ## Preguntas frecuentes
 
 **¿Tengo que instalarlo?**
-No. Odoo lo instala solo cuando los dos módulos están instalados.
+No, pero tienes que descargarlo: Odoo Apps no lo trae con los módulos que enlaza. Una vez entre tus módulos, Odoo lo instala solo cuando los dos módulos están instalados.
 
 **¿Quién puede elegir la lista de una línea?**
 Los usuarios con el permiso de *Lista de precios por línea de pedido*. Este enlace no lo cambia.

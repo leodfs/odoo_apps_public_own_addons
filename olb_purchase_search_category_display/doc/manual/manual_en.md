@@ -30,7 +30,7 @@ edition: Community and Enterprise
 | Price | Free |
 | Languages | English, Spanish. Other languages on request. |
 
-This is a link module. Odoo installs it by itself the moment the last of Purchase and Product Search Category Display is installed.
+This is a link module. Odoo Apps does not download it with the modules it links: download it together with them (it is free). Once it is among your modules, Odoo installs it by itself the moment the last of Purchase and Product Search Category Display is installed.
 
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository), next to Product Search Category Display, and restart the Odoo server.</li>
@@ -52,7 +52,7 @@ Once chosen, the line takes Odoo's description (or the vendor's name and code, a
 ## Frequently asked questions
 
 **Do I need to install it?**
-No. Odoo installs it by itself when Purchase and Product Search Category Display are both installed.
+No, but you have to download it: Odoo Apps does not bring it with the modules it links. Once it is among your modules, Odoo installs it by itself when Purchase and Product Search Category Display are both installed.
 
 **Can I still search by the vendor's product code?**
 Yes. The product codes and names of the vendor (on the *Purchase* tab of the product) are found and shown as in Odoo.

@@ -32,7 +32,7 @@ This free module adds one setting per point of sale. When it is on, the invoice 
 
 ### Installation
 
-The module installs by itself when *POS Combo Advanced* and *Invoice Ticket Format* are both installed. To install it by hand: <span class="menu">Apps</span>, <span class="menu">Update Apps List</span>, search for **POS Combo Advanced - Invoice Ticket Format** and click <span class="menu">Activate</span>.
+It is free, but Odoo Apps does not download it with *POS Combo Advanced* or *Invoice Ticket Format*: download it together with them. Once it is among your modules, it installs by itself when both are installed. If they already were before it arrived, install it by hand: <span class="menu">Apps</span>, <span class="menu">Update Apps List</span>, search for **POS Combo Advanced - Invoice Ticket Format** and click <span class="menu">Activate</span>.
 
 The setting starts unchecked on every point of sale: the ticket does not change until you check it. A database that already had both modules gets this one with the upgrade of *POS Combo Advanced* to 19.0.1.0.1.
 

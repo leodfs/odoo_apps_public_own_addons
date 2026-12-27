@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 Con **POS Employee Access**, cada empleado tiene, entre otros, el acceso **Cambiar el precio**: sin él, la tecla **Precio** del teclado numérico queda desactivada. Con **POS Order Line Pricelist**, el cajero cambia el precio de una línea eligiendo su lista de precios.
 
-Sin este puente, un empleado que no puede cambiar precios igual podría bajar uno eligiendo una lista más barata para la línea. Este puente, que se instala solo con los dos módulos, hace que la lista de una línea siga el mismo acceso.
+Sin este puente, un empleado que no puede cambiar precios igual podría bajar uno eligiendo una lista más barata para la línea. Este puente gratuito, que se instala solo con los dos módulos cuando está entre los tuyos, hace que la lista de una línea siga el mismo acceso.
 
 ### Qué incluye
 
@@ -19,7 +19,7 @@ Sin este puente, un empleado que no puede cambiar precios igual podría bajar un
 | Además de las otras reglas | El acceso solo reduce quién elige: con **Solo los gerentes cambian la lista de una línea** o **Control de precios**, el cajero además debe ser de los que pueden (gerentes, empleados avanzados, quienes tienen **Cambiar la lista de precios de las líneas del PdV**). |
 | Validado en el servidor | Una línea elegida por un cajero sin el acceso (una orden hecha sin conexión antes de que cambiara el acceso, una llamada manipulada) conserva su precio, pierde la lista y la orden lo anota en su historial. |
 | Devoluciones | Una devolución conserva la lista de la línea que devuelve, la haga quien la haga. |
-| Nada que instalar a mano | Se instala solo con POS Order Line Pricelist y POS Employee Access. No tiene campos, menús ni ajustes propios. |
+| Nada que instalar a mano | Se instala solo con POS Order Line Pricelist y POS Employee Access cuando está entre tus módulos: descárgalo también. No tiene campos, menús ni ajustes propios. |
 
 ## Requisitos e instalación
 
@@ -31,7 +31,7 @@ Sin este puente, un empleado que no puede cambiar precios igual podría bajar un
 | Módulos requeridos | POS Order Line Pricelist, POS Employee Access |
 | Idiomas | Inglés, español. Otros idiomas a pedido. |
 
-El módulo se instala solo en cuanto están instalados los dos módulos. Para instalarlo a mano:
+Es gratuito, pero Odoo Apps no lo descarga con los dos módulos: descárgalo junto con ellos. Ya entre tus módulos, se instala solo en cuanto están instalados los dos. Si ya lo estaban antes de que llegara, instálalo a mano:
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o agrégala a tu repositorio de Odoo.sh).</li>

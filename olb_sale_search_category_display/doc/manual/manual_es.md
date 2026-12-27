@@ -29,7 +29,7 @@ edition: Community y Enterprise
 | Precio | Gratis |
 | Idiomas | Inglés y español. Otros idiomas a pedido. |
 
-Es un módulo de enlace. Odoo lo instala solo en cuanto están instalados Ventas y Categoría (marca) en la búsqueda de productos.
+Es un módulo de enlace. Odoo Apps no lo descarga con los módulos que enlaza: descárgalo junto con ellos (es gratuito). Una vez entre tus módulos, Odoo lo instala solo en cuanto están instalados Ventas y Categoría (marca) en la búsqueda de productos.
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o súbela a tu repositorio de Odoo.sh), junto a Product Search Category Display, y reinicia el servidor de Odoo.</li>
@@ -55,7 +55,7 @@ Al elegirlo, la línea toma la descripción de Odoo, sin la marca; lo mismo la f
 ## Preguntas frecuentes
 
 **¿Tengo que instalarlo?**
-No. Odoo lo instala solo cuando Ventas y Categoría (marca) en la búsqueda de productos están instalados.
+No, pero tienes que descargarlo: Odoo Apps no lo trae con los módulos que enlaza. Una vez entre tus módulos, Odoo lo instala solo cuando Ventas y Categoría (marca) en la búsqueda de productos están instalados.
 
 **¿Dónde más aparece la marca?**
 En las líneas de las órdenes de compra con *Purchase Search Category Display*, y en el Punto de venta con *POS Product Category Display*. Las plantillas de cotización, las listas sueltas de líneas de venta y las facturas conservan la búsqueda de productos de Odoo.

@@ -8,7 +8,7 @@ edition: Enterprise
 
 *POS Preparation Display Kitchen Analysis* shows the orders of the preparation display in the backend, with the minutes each order spent in each stage. With the employee login of the point of sale, every order is sent by a known employee: this free module brings that employee to the kitchen analysis, so the manager can compare the service times of each waiter's tables.
 
-It installs by itself and needs no setting.
+It installs by itself when it is among your modules (download it too) and needs no setting.
 
 ### What you get
 
@@ -28,7 +28,7 @@ It installs by itself and needs no setting.
 | Required apps | *POS Preparation Display Kitchen Analysis* and the employee login of the point of sale (`pos_hr`) |
 | Languages | English, Spanish. Other languages on request. |
 
-The module **installs by itself** when *POS Preparation Display Kitchen Analysis* and the employee login of the point of sale (`pos_hr`) are both installed. To install it by hand: copy the module folder into your custom addons path, restart the server, and in <span class="menu">Apps</span> click <span class="menu">Update Apps List</span>, search for **POS Preparation Display Kitchen Analysis HR** and click <span class="menu">Activate</span>.
+It is free, but Odoo Apps does not download it with *POS Preparation Display Kitchen Analysis*: download it together with it. Once it is among your modules, it **installs by itself** when *POS Preparation Display Kitchen Analysis* and the employee login of the point of sale (`pos_hr`) are both installed. If they already were before it arrived, install it by hand: copy the module folder into your custom addons path, restart the server, and in <span class="menu">Apps</span> click <span class="menu">Update Apps List</span>, search for **POS Preparation Display Kitchen Analysis HR** and click <span class="menu">Activate</span>.
 
 The demo of this manual is the bistro *Harbor Table*: the waiters Marcus Reed and Sarah Kim sign in at the till with their PIN and send the 19 orders of the lunch service to the Kitchen and Bar displays.
 

@@ -15,6 +15,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 It installs by itself when *POS Preparation Display Kitchen Analysis* and
 the employee login of the point of sale (``pos_hr``) are both installed. To
 install it by hand:
@@ -40,6 +43,9 @@ Español
 En **Punto de venta > Órdenes > Cocina** (Pedidos de cocina, Historial de etapas y Tiempo promedio por etapa), el
 empleado que envió cada pedido y la agrupación **Empleado**. Requiere Odoo
 Enterprise. El manual completo en español (PDF) está en ``doc/manual``.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

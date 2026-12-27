@@ -32,7 +32,7 @@ Este módulo gratuito agrega un ajuste por punto de venta. Cuando está activado
 
 ### Instalación
 
-El módulo se instala solo cuando *POS Combo Advanced* e *Invoice Ticket Format* están instalados. Para instalarlo a mano: <span class="menu">Aplicaciones</span>, <span class="menu">Actualizar lista de aplicaciones</span>, busca **POS Combo Advanced - Invoice Ticket Format** y pulsa <span class="menu">Activar</span>.
+Es gratuito, pero Odoo Apps no lo descarga con *POS Combo Advanced* ni con *Invoice Ticket Format*: descárgalo junto con ellos. Ya entre tus módulos, se instala solo cuando los dos están instalados. Si ya lo estaban antes de que llegara, instálalo a mano: <span class="menu">Aplicaciones</span>, <span class="menu">Actualizar lista de aplicaciones</span>, busca **POS Combo Advanced - Invoice Ticket Format** y pulsa <span class="menu">Activar</span>.
 
 El ajuste empieza desmarcado en todos los puntos de venta: el ticket no cambia hasta que lo marques. Una base de datos que ya tenía los dos módulos recibe este con la actualización de *POS Combo Advanced* a 19.0.1.0.1.
 

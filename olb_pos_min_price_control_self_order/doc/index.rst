@@ -21,6 +21,9 @@ Requirements
 * Odoo apps: Point of Sale and its self-order (``pos_self_order``)
 * Modules: POS Minimum Price Control
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 Nothing to configure. See the manual of *POS Minimum Price Control*.
 
 Español
@@ -29,6 +32,9 @@ Español
 Puente técnico que se instala solo con *Control de precio mínimo en el Punto de venta* y
 el autopedido del punto de venta (*pos_self_order*): el quiosco y el menú móvil, abiertos
 a cualquiera, no cargan los precios mínimos de los productos; las cajas de la empresa sí.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

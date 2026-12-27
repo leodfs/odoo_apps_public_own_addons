@@ -29,7 +29,7 @@ edition: Community and Enterprise
 | Price | Free |
 | Languages | English, Spanish. Other languages on request. |
 
-This is a link module. Odoo installs it by itself the moment the last of Sales and Product Search Category Display is installed.
+This is a link module. Odoo Apps does not download it with the modules it links: download it together with them (it is free). Once it is among your modules, Odoo installs it by itself the moment the last of Sales and Product Search Category Display is installed.
 
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository), next to Product Search Category Display, and restart the Odoo server.</li>
@@ -55,7 +55,7 @@ Once chosen, the line takes Odoo's description, without the brand; so do the inv
 ## Frequently asked questions
 
 **Do I need to install it?**
-No. Odoo installs it by itself when Sales and Product Search Category Display are both installed.
+No, but you have to download it: Odoo Apps does not bring it with the modules it links. Once it is among your modules, Odoo installs it by itself when Sales and Product Search Category Display are both installed.
 
 **Where else does the brand appear?**
 In the lines of purchase orders with *Purchase Search Category Display*, and in the Point of Sale with *POS Product Category Display*. Quotation templates, the separate lists of sales order lines and invoices keep Odoo's product search.

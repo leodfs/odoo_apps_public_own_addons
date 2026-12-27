@@ -15,6 +15,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 The module installs by itself when both modules are installed (or install it
 from **Apps**). The setting starts unchecked: the ticket does not change.
 
@@ -41,6 +44,9 @@ Marca **Ocultar componentes del combo en la factura** en la sección
 *Facturas y recibos* del punto de venta: el ticket de factura deja fuera las
 opciones del combo facturadas a 0. El manual completo en español (PDF) está en
 ``doc/manual``.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

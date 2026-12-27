@@ -28,7 +28,7 @@ edition: Community y Enterprise
 | Precio | Gratis |
 | Idiomas | Inglés y español. Otros idiomas a pedido. |
 
-Es un módulo de enlace: no tiene nada que configurar. Odoo lo instala solo en cuanto están instalados Ventas y Precios por margen.
+Es un módulo de enlace: no tiene nada que configurar. Odoo Apps no lo descarga con los módulos que enlaza: descárgalo junto con ellos (es gratuito). Una vez entre tus módulos, Odoo lo instala solo en cuanto están instalados Ventas y Precios por margen.
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o súbela a tu repositorio de Odoo.sh), junto a Precios por margen, y reinicia el servidor de Odoo.</li>
@@ -61,7 +61,7 @@ Un vendedor sin esos permisos no ve ninguno de los dos menús: los márgenes y c
 ## Preguntas frecuentes
 
 **¿Tengo que instalarlo?**
-No. Odoo lo instala solo cuando Ventas y Precios por margen están instalados.
+No, pero tienes que descargarlo: Odoo Apps no lo trae con los módulos que enlaza. Una vez entre tus módulos, Odoo lo instala solo cuando Ventas y Precios por margen están instalados.
 
 **¿Cambia los precios o las órdenes de venta?**
 No. Solo agrega los dos menús. Los precios los calcula *Precios por margen*; avisar o impedir ventas debajo del precio mínimo es tarea de *Control de precio mínimo en ventas*.

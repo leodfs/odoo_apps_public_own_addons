@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 With **POS Employee Access**, each employee has, among others, the **Change Price** access: without it, the **Price** key of the numpad is disabled. With **POS Order Line Pricelist**, the cashier changes the price of a line by choosing its pricelist.
 
-Without this bridge, an employee who may not change prices could still lower one by choosing a cheaper pricelist for the line. This bridge, which installs itself with both modules, makes the pricelist of a line follow the same access.
+Without this bridge, an employee who may not change prices could still lower one by choosing a cheaper pricelist for the line. This free bridge, which installs itself with both modules when it is among yours, makes the pricelist of a line follow the same access.
 
 ### What you get
 
@@ -19,7 +19,7 @@ Without this bridge, an employee who may not change prices could still lower one
 | On top of the other rules | The access only narrows who chooses: with **Only Managers Change the Pricelist of a Line** or **Price Control**, the cashier must also be one of those who may (managers, advanced employees, holders of **Change the Pricelist of POS Lines**). |
 | Checked on the server | A line chosen by a cashier without the access (an order made offline before the access changed, a crafted call) keeps its price, loses the pricelist, and the order says so in its history. |
 | Refunds | A refund keeps the pricelist of the line it gives back, whoever makes it. |
-| Nothing to install by hand | Installs itself with POS Order Line Pricelist and POS Employee Access. No field, menu or setting of its own. |
+| Nothing to install by hand | Installs itself with POS Order Line Pricelist and POS Employee Access when it is among your modules: download it too. No field, menu or setting of its own. |
 
 ## Requirements and installation
 
@@ -31,7 +31,7 @@ Without this bridge, an employee who may not change prices could still lower one
 | Required modules | POS Order Line Pricelist, POS Employee Access |
 | Languages | English, Spanish. Other languages on request. |
 
-The module installs itself as soon as both modules are installed. To install it by hand:
+It is free, but Odoo Apps does not download it with the two modules: download it together with them. Once it is among your modules, it installs itself as soon as both are installed. If they already were before it arrived, install it by hand:
 
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository).</li>

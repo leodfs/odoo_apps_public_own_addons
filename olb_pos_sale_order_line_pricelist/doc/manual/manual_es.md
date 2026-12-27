@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 Con **Sale Order Line Pricelist**, cada línea de una cotización puede tener su propia lista de precios. Con **POS Order Line Pricelist**, lo mismo en la caja. Muchas tiendas preparan la cotización en Ventas y la cobran en el mostrador (*Cotización/orden › Cerrar la orden*).
 
-Sin este puente, la orden del punto de venta que cobra la cotización perdería la lista de cada línea, y el análisis de ventas solo agruparía por lista de la línea las cotizaciones, no la caja. Este puente, que se instala solo con los dos módulos y el enlace entre Ventas y el punto de venta:
+Sin este puente, la orden del punto de venta que cobra la cotización perdería la lista de cada línea, y el análisis de ventas solo agruparía por lista de la línea las cotizaciones, no la caja. Este puente gratuito, que se instala solo con los dos módulos y el enlace entre Ventas y el punto de venta cuando está entre tus módulos:
 
 * hace que **cada línea cobrada en la caja conserve la lista de precios** con la que se valorizó en la cotización;
 * agrega la caja al análisis **Lista de precios de la línea** de <span class="menu">Ventas › Reportes</span>, junto a las cotizaciones y órdenes de venta.
@@ -19,7 +19,7 @@ Sin este puente, la orden del punto de venta que cobra la cotización perdería 
 |---|---|
 | La cotización conserva sus listas | Al cerrar en la caja una cotización, cada línea de la orden del punto de venta toma la lista de su línea de venta. |
 | Un solo análisis | **Lista de precios de la línea** en el análisis de ventas también da la lista de cada línea vendida en la caja (la suya o la de su orden). |
-| Nada que configurar | Se instala solo con Sale Order Line Pricelist, POS Order Line Pricelist y Punto de venta - Ventas. No tiene campos, menús ni ajustes propios. |
+| Nada que configurar | Se instala solo con Sale Order Line Pricelist, POS Order Line Pricelist y Punto de venta - Ventas cuando está entre tus módulos: descárgalo también. No tiene campos, menús ni ajustes propios. |
 
 ## Requisitos e instalación
 
@@ -31,7 +31,7 @@ Sin este puente, la orden del punto de venta que cobra la cotización perdería 
 | Módulos requeridos | Sale Order Line Pricelist, POS Order Line Pricelist, Punto de venta - Ventas (*pos_sale*) |
 | Idiomas | Inglés, español. Otros idiomas a pedido. |
 
-El módulo se instala solo en cuanto están instalados los módulos requeridos. Para instalarlo a mano:
+Es gratuito, pero Odoo Apps no lo descarga con los módulos requeridos: descárgalo junto con ellos. Ya entre tus módulos, se instala solo en cuanto están instalados. Si ya lo estaban antes de que llegara, instálalo a mano:
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o agrégala a tu repositorio de Odoo.sh).</li>

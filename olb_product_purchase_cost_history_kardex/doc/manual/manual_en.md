@@ -30,6 +30,8 @@ This free link puts both histories one click apart, in the **Cost History** tab 
 | Price | Free |
 | Languages | English, Spanish. Other languages on request. |
 
+Odoo Apps does not download it with the modules it links: download it together with them (it is free). Once it is among your modules, Odoo installs it by itself as soon as they are installed.
+
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository), next to the two modules it links, and restart the Odoo server.</li>
 <li>If both modules were already installed before the folder arrived, go to <span class="menu">Apps</span>, click <span class="menu">Update Apps List</span>, search for <strong>Product Purchase Cost History - Kardex</strong> and click <span class="menu">Activate</span> once.</li>
@@ -59,7 +61,7 @@ Open a product, tab **Cost History**. The two buttons are next to **Full History
 ## Frequently asked questions
 
 **Do I need to install it?**
-No. Odoo installs it by itself when both modules are installed.
+No, but you have to download it: Odoo Apps does not bring it with the modules it links. Once it is among your modules, Odoo installs it by itself when both modules are installed.
 
 **Why are the two costs different?**
 The acquisition cost is the price of the last bill with its taxes; the valuation cost is Odoo's stock cost (average, FIFO or standard), without taxes and moved by every receipt and delivery. Each answers a different question: what did it cost to buy, and what is the stock worth.

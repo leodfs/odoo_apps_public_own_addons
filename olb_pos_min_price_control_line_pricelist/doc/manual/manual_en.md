@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 With **POS Minimum Price Control**, the register compares each line with the minimum price of the margins: the one of the margin level of the pricelist of the order. With **POS Order Line Pricelist**, the cashier can give a line its own pricelist, for example *Dealer* for a backpack inside an order at *Public Price*.
 
-Without this bridge, that line would be compared with the minimum of the pricelist of the order: a minimum that does not match the price it is sold at. This bridge, which installs itself with both modules, makes **the line take the minimum of the margin level of its own pricelist** (or of the sales price level when the pricelist has no level), at the register and on the server, the same way.
+Without this bridge, that line would be compared with the minimum of the pricelist of the order: a minimum that does not match the price it is sold at. This free bridge, which installs itself with both modules when it is among yours, makes **the line take the minimum of the margin level of its own pricelist** (or of the sales price level when the pricelist has no level), at the register and on the server, the same way.
 
 ### What it includes
 
@@ -18,7 +18,7 @@ Without this bridge, that line would be compared with the minimum of the priceli
 | No level on the pricelist | If the line's pricelist has no margin level, the sales price level applies, as for any pricelist. |
 | At the register | The line in red, the warning and the dialog when paying use that minimum, offline too. |
 | On the server | The server checks with the same minimum when the order arrives. |
-| Nothing to set up | Installs itself with POS Minimum Price Control and POS Order Line Pricelist. No field, menu or setting of its own. |
+| Nothing to set up | Installs itself with POS Minimum Price Control and POS Order Line Pricelist when it is among your modules: download it too. No field, menu or setting of its own. |
 
 ## Requirements and installation
 
@@ -30,7 +30,7 @@ Without this bridge, that line would be compared with the minimum of the priceli
 | Required modules | POS Minimum Price Control, POS Order Line Pricelist |
 | Languages | English, Spanish. Other languages on request. |
 
-The module installs itself as soon as both modules are installed. To install it by hand:
+It is free, but Odoo Apps does not download it with the two modules: download it together with them. Once it is among your modules, it installs itself as soon as both are installed. If they already were before it arrived, install it by hand:
 
 <ol class="steps">
 <li>Copy the module folder into your addons path (or add it to your Odoo.sh repository).</li>

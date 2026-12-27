@@ -16,6 +16,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 It installs itself when both modules are installed. To install it by hand,
 copy the ``olb_pos_order_line_pricelist_channel`` folder into your custom addons
 path (or your Odoo.sh repository), restart the server, then in **Apps** click
@@ -48,6 +51,9 @@ Español
 Una lista de precios con **Solo vender sus productos** se ofrece como lista de
 una línea solo para los productos que vende, en la caja y en el servidor. El
 manual completo en español (PDF) está en ``doc/manual``.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

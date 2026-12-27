@@ -10,7 +10,7 @@ edition: Enterprise
 
 *POS Partner Credit Line - Settle Due* lists the invoices collected at the till on the closing window and on the sales report. *POS Session Report Ticket* prints a 76 mm ticket of the session. This module joins both: the ticket gets a **CREDIT COLLECTIONS** section with every invoice collected.
 
-It is installed by itself when both modules are installed. There is nothing to set up.
+It is free and installs itself when both modules are installed, as long as it is among your modules: download it too. There is nothing to set up.
 
 ## Requirements and installation
 
@@ -22,7 +22,7 @@ It is installed by itself when both modules are installed. There is nothing to s
 | Required modules | POS Partner Credit Line - Settle Due, POS Session Report Ticket |
 | Languages | English, Spanish |
 
-Copy the module folder into your addons path (or add it to your Odoo.sh repository) and restart the server: it installs itself with both modules. To activate it by hand, in <span class="menu">Apps</span> click <span class="menu">Update Apps List</span>, search for <strong>POS Partner Credit Line - Session Report Ticket</strong> and click <span class="menu">Activate</span>.
+Copy the module folder into your addons path (or add it to your Odoo.sh repository) and restart the server: Odoo Apps does not download it with the two modules, so download it together with them; once it is among your modules, it installs itself with them. If they were already installed before it arrived, activate it by hand: in <span class="menu">Apps</span> click <span class="menu">Update Apps List</span>, search for <strong>POS Partner Credit Line - Session Report Ticket</strong> and click <span class="menu">Activate</span>.
 
 ## The ticket
 

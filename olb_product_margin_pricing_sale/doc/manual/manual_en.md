@@ -28,7 +28,7 @@ edition: Community and Enterprise
 | Price | Free |
 | Languages | English, Spanish. Other languages on request. |
 
-This is a link module: it has nothing to set up. Odoo installs it by itself the moment the last of Sales and Product Margin Pricing is installed.
+This is a link module: it has nothing to set up. Odoo Apps does not download it with the modules it links: download it together with them (it is free). Once it is among your modules, Odoo installs it by itself the moment the last of Sales and Product Margin Pricing is installed.
 
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository), next to Product Margin Pricing, and restart the Odoo server.</li>
@@ -61,7 +61,7 @@ A salesperson without those rights sees neither menu: the margins and costs stay
 ## Frequently asked questions
 
 **Do I need to install it?**
-No. Odoo installs it by itself when Sales and Product Margin Pricing are both installed.
+No, but you have to download it: Odoo Apps does not bring it with the modules it links. Once it is among your modules, Odoo installs it by itself when Sales and Product Margin Pricing are both installed.
 
 **Does it change the prices or the sales orders?**
 No. It only adds the two menus. The prices come from *Product Margin Pricing*; warning or stopping sales below the minimum price is the job of *Sale Minimum Price Control*.

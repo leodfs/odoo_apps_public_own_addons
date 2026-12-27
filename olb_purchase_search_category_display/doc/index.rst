@@ -15,6 +15,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 Installed automatically with the Purchase app and *Product Search Category
 Display*. Nothing else to set up: the options are in **Settings > General
 Settings > Product Search**.
@@ -31,6 +34,9 @@ Español
 Activa la categoría (marca) en la búsqueda de productos de las líneas de
 solicitudes de cotización y órdenes de compra. Se instala solo; el manual en español está en
 ``doc/manual``.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

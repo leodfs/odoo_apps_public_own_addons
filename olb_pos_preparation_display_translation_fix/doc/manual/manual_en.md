@@ -26,7 +26,7 @@ This free module shows those labels in the language of the user of the screen. I
 | Required apps | The preparation display of the point of sale (`pos_enterprise`, of Odoo Enterprise) and the free *POS Translation Fix* |
 | Languages | Spanish (es, es_419, es_PE). Other languages on request. |
 
-The module **installs by itself** when the preparation display and *POS Translation Fix* are both installed. To install it by hand: copy the module folder into your custom addons path, restart the server, and in <span class="menu">Apps</span> click <span class="menu">Update Apps List</span>, search for **POS Preparation Display Translation Fix** and click <span class="menu">Activate</span>.
+It is free, but Odoo Apps does not download it with *POS Translation Fix*: download it together with it. Once it is among your modules, it **installs by itself** when the preparation display and *POS Translation Fix* are both installed. If they already were before it arrived, install it by hand: copy the module folder into your custom addons path, restart the server, and in <span class="menu">Apps</span> click <span class="menu">Update Apps List</span>, search for **POS Preparation Display Translation Fix** and click <span class="menu">Activate</span>.
 
 There is nothing to set up. The screen uses the language of the user who opens it: set the user language to Spanish in <span class="menu">Settings › Users</span> (or in their preferences).
 

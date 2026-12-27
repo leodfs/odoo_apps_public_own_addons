@@ -10,7 +10,7 @@ edition: Enterprise
 
 *POS Partner Credit Line - Settle Due* lista las facturas cobradas en la caja en la ventana de cierre y en el reporte de ventas. *POS Session Report Ticket* imprime un ticket de 76 mm de la sesión. Este módulo une los dos: el ticket recibe una sección **COBRANZAS DE CRÉDITO** con cada factura cobrada.
 
-Se instala solo cuando los dos módulos están instalados. No hay nada que configurar.
+Es gratuito y se instala solo cuando los dos módulos están instalados, siempre que esté entre tus módulos: descárgalo también. No hay nada que configurar.
 
 ## Requisitos e instalación
 
@@ -22,7 +22,7 @@ Se instala solo cuando los dos módulos están instalados. No hay nada que confi
 | Módulos requeridos | POS Partner Credit Line - Settle Due, POS Session Report Ticket |
 | Idiomas | Inglés, español |
 
-Copia la carpeta del módulo en tu ruta de addons (o agrégala a tu repositorio de Odoo.sh) y reinicia el servidor: se instala solo con los dos módulos. Para activarlo a mano, en <span class="menu">Aplicaciones</span> haz clic en <span class="menu">Actualizar lista de aplicaciones</span>, busca <strong>POS Partner Credit Line - Session Report Ticket</strong> y haz clic en <span class="menu">Activar</span>.
+Copia la carpeta del módulo en tu ruta de addons (o agrégala a tu repositorio de Odoo.sh) y reinicia el servidor: Odoo Apps no lo descarga con los dos módulos, así que descárgalo junto con ellos; ya entre tus módulos, se instala solo con ellos. Si ya estaban instalados antes de que llegara, actívalo a mano: en <span class="menu">Aplicaciones</span> haz clic en <span class="menu">Actualizar lista de aplicaciones</span>, busca <strong>POS Partner Credit Line - Session Report Ticket</strong> y haz clic en <span class="menu">Activar</span>.
 
 ## El ticket
 

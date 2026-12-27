@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 Con **POS Pricelist Channel**, una lista de precios marcada con **Solo vender sus productos** vende solo los productos a los que llegan sus reglas: la lista de Rappi para la hidratación, la linterna y las medias; la de PedidosYa para la ropa. Con **POS Order Line Pricelist**, el cajero elige la lista de precios de cada línea.
 
-Juntos, sin este puente, la comparación de una línea ofrecería la lista de Rappi para una bolsa de dormir que Rappi no vende. Este puente, que se instala solo con los dos módulos, aplica las reglas del canal a la lista de precios de cada línea.
+Juntos, sin este puente, la comparación de una línea ofrecería la lista de Rappi para una bolsa de dormir que Rappi no vende. Este puente gratuito, que se instala solo con los dos módulos cuando está entre los tuyos, aplica las reglas del canal a la lista de precios de cada línea.
 
 ### Qué incluye
 
@@ -18,7 +18,7 @@ Juntos, sin este puente, la comparación de una línea ofrecería la lista de Ra
 | Las mismas reglas que la pantalla de productos | La caja usa las reglas con las que POS Pricelist Channel muestra los productos, también sin conexión. |
 | Validado en el servidor | Una línea que llega con esa lista para un producto que no vende (datos cambiados sin conexión, una llamada manipulada) conserva su precio, que ya se cobró, pierde la lista y la orden lo anota en su historial. |
 | Devoluciones | Una devolución conserva la lista de la línea que devuelve, aunque la regla ya no exista. |
-| Nada que instalar a mano | Se instala solo con POS Order Line Pricelist y POS Pricelist Channel. No tiene campos, menús ni ajustes propios. |
+| Nada que instalar a mano | Se instala solo con POS Order Line Pricelist y POS Pricelist Channel cuando está entre tus módulos: descárgalo también. No tiene campos, menús ni ajustes propios. |
 
 ## Requisitos e instalación
 
@@ -30,7 +30,7 @@ Juntos, sin este puente, la comparación de una línea ofrecería la lista de Ra
 | Módulos requeridos | POS Order Line Pricelist, POS Pricelist Channel |
 | Idiomas | Inglés, español. Otros idiomas a pedido. |
 
-El módulo se instala solo en cuanto están instalados los dos módulos. Para instalarlo a mano:
+Es gratuito, pero Odoo Apps no lo descarga con los dos módulos: descárgalo junto con ellos. Ya entre tus módulos, se instala solo en cuanto están instalados los dos. Si ya lo estaban antes de que llegara, instálalo a mano:
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o agrégala a tu repositorio de Odoo.sh).</li>

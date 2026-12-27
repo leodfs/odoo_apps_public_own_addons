@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 Con **POS Minimum Price Control**, la caja compara cada línea con el precio mínimo de los márgenes: el del nivel de margen de la lista de precios de la orden. Con **POS Order Line Pricelist**, el cajero puede dar a una línea su propia lista de precios, por ejemplo *Distribuidor* para una mochila dentro de una orden a *Precio público*.
 
-Sin este puente, esa línea se compararía con el mínimo de la lista de la orden: un mínimo que no corresponde al precio con el que se vende. Este puente, que se instala solo con los dos módulos, hace que **la línea tome el mínimo del nivel de margen de su propia lista** (o del nivel del precio de venta cuando la lista no tiene nivel), en la caja y en el servidor, de la misma forma.
+Sin este puente, esa línea se compararía con el mínimo de la lista de la orden: un mínimo que no corresponde al precio con el que se vende. Este puente gratuito, que se instala solo con los dos módulos cuando está entre los tuyos, hace que **la línea tome el mínimo del nivel de margen de su propia lista** (o del nivel del precio de venta cuando la lista no tiene nivel), en la caja y en el servidor, de la misma forma.
 
 ### Qué incluye
 
@@ -18,7 +18,7 @@ Sin este puente, esa línea se compararía con el mínimo de la lista de la orde
 | Sin nivel en la lista | Si la lista de la línea no tiene nivel de margen, vale el nivel del precio de venta, como para cualquier lista. |
 | En la caja | La línea en rojo, el aviso y el diálogo al pagar usan ese mínimo, también sin conexión. |
 | En el servidor | El servidor controla con el mismo mínimo cuando llega la orden. |
-| Nada que configurar | Se instala solo con POS Minimum Price Control y POS Order Line Pricelist. No tiene campos, menús ni ajustes propios. |
+| Nada que configurar | Se instala solo con POS Minimum Price Control y POS Order Line Pricelist cuando está entre tus módulos: descárgalo también. No tiene campos, menús ni ajustes propios. |
 
 ## Requisitos e instalación
 
@@ -30,7 +30,7 @@ Sin este puente, esa línea se compararía con el mínimo de la lista de la orde
 | Módulos requeridos | POS Minimum Price Control, POS Order Line Pricelist |
 | Idiomas | Inglés, español. Otros idiomas a pedido. |
 
-El módulo se instala solo en cuanto están instalados los dos módulos. Para instalarlo a mano:
+Es gratuito, pero Odoo Apps no lo descarga con los dos módulos: descárgalo junto con ellos. Ya entre tus módulos, se instala solo en cuanto están instalados los dos. Si ya lo estaban antes de que llegara, instálalo a mano:
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o agrégala a tu repositorio de Odoo.sh).</li>

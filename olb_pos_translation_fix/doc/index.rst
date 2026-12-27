@@ -18,8 +18,10 @@ Installation
    add it to your Odoo.sh repository.
 #. Restart the Odoo server.
 #. Go to **Apps**, click **Update Apps List**, search for
-   *POS Translation Fix* and click **Activate**. In a new database it
-   installs by itself with the Point of Sale.
+   *POS Translation Fix* and click **Activate**. Once it is in your addons
+   path, it installs by itself with the Point of Sale. Its free parts
+   (*POS Restaurant Translation Fix* and *POS Preparation Display Translation
+   Fix*) do not come with it either: download them too if you use those apps.
 #. Reload the point of sale in the browser of each till.
 
 Usage

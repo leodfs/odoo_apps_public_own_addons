@@ -28,6 +28,9 @@ Requirements
 * Odoo apps: Sales, eCommerce
 * Modules: Sales Minimum Price Control
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 Nothing to configure. A user manual with screenshots is included in ``doc/manual``
 (English and Spanish, PDF).
 
@@ -40,6 +43,9 @@ la tienda y nunca se bloquean; una orden web confirmada debajo del mínimo gener
 actividad de revisión para su vendedor. Un carrito cambiado en el backend por un usuario
 que no puede vender debajo del mínimo, o con líneas traídas de otra orden, se controla
 como cualquier cotización y no se paga en línea hasta que se apruebe.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

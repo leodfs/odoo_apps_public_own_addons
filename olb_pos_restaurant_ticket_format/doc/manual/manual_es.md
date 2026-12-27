@@ -46,7 +46,7 @@ Restaurantes que entregan facturas en la caja (empresas que quieren la mesa de u
 
 <ol class="steps">
 <li>Copia la carpeta del módulo y las de sus módulos necesarios en tu ruta de addons personalizados (o añádelas a tu repositorio de Odoo.sh) y reinicia el servidor de Odoo.</li>
-<li>Ve a <span class="menu">Aplicaciones</span> y pulsa <span class="menu">Actualizar lista de aplicaciones</span>. El módulo se instala solo cuando el restaurante y <em>POS Ticket Format</em> están instalados; si no, busca <strong>POS Restaurant Ticket Format</strong> y pulsa <span class="menu">Activar</span>.</li>
+<li>Ve a <span class="menu">Aplicaciones</span> y pulsa <span class="menu">Actualizar lista de aplicaciones</span>. Odoo Apps no lo descarga con <em>POS Ticket Format</em>: descárgalo junto con él (es gratuito). Ya entre tus módulos, se instala solo cuando el restaurante y <em>POS Ticket Format</em> están instalados; si no, busca <strong>POS Restaurant Ticket Format</strong> y pulsa <span class="menu">Activar</span>.</li>
 </ol>
 
 ## Uso, paso a paso

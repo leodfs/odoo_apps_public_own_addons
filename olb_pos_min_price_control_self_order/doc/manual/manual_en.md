@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 **POS Minimum Price Control** loads the minimum price of each product into the register, to check discounts offline too. The self-order of the point of sale (the **kiosk** and the **mobile menu** with a QR code) loads the products without signing in, on the customer's phone or on a screen in the store.
 
-Without this bridge, that data could include the minimum prices: the lowest margin the company accepts would be visible to customers and visitors. This bridge, which installs itself with both modules, **keeps the minimum prices out of what the kiosk and the mobile menu load**. The registers of the company still load them as usual.
+Without this bridge, that data could include the minimum prices: the lowest margin the company accepts would be visible to customers and visitors. This free bridge, which installs itself with both modules when it is among yours, **keeps the minimum prices out of what the kiosk and the mobile menu load**. The registers of the company still load them as usual.
 
 ### What it includes
 
@@ -18,7 +18,7 @@ Without this bridge, that data could include the minimum prices: the lowest marg
 | Registers unchanged | The registers of the company still load the minimums to check the lines. |
 | Self-order orders | Priced by the server and never refused, neither at the register nor by the server, whoever pays them. |
 | Review | A self-order order below the minimum is always marked and gets an activity for the responsible for minimum prices, in both modes. |
-| Nothing to set up | Installs itself with POS Minimum Price Control and the self-order of the point of sale. No field, menu or setting of its own. |
+| Nothing to set up | Installs itself with POS Minimum Price Control and the self-order of the point of sale when it is among your modules: download it too. No field, menu or setting of its own. |
 
 ## Requirements and installation
 
@@ -30,7 +30,7 @@ Without this bridge, that data could include the minimum prices: the lowest marg
 | Required modules | POS Minimum Price Control |
 | Languages | English, Spanish. Other languages on request. |
 
-The module installs itself as soon as both modules are installed. To install it by hand:
+It is free, but Odoo Apps does not download it with the two modules: download it together with them. Once it is among your modules, it installs itself as soon as both are installed. If they already were before it arrived, install it by hand:
 
 <ol class="steps">
 <li>Copy the module folder into your addons path (or add it to your Odoo.sh repository).</li>

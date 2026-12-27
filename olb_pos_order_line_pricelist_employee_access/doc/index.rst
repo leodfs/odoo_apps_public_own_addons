@@ -16,6 +16,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 It installs itself when both modules are installed. To install it by hand,
 copy the ``olb_pos_order_line_pricelist_employee_access`` folder into your custom
 addons path (or your Odoo.sh repository), restart the server, then in
@@ -49,6 +52,9 @@ Español
 Elegir la lista de precios de una línea cambia su precio: solo lo hacen los
 empleados con el acceso **Cambiar el precio**. El manual completo en
 español (PDF) está en ``doc/manual``.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

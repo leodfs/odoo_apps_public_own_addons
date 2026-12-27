@@ -30,7 +30,7 @@ edition: Community y Enterprise
 | Precio | Gratis |
 | Idiomas | Inglés y español. Otros idiomas a pedido. |
 
-Es un módulo de enlace. Odoo lo instala solo en cuanto están instalados Compras y Categoría (marca) en la búsqueda de productos.
+Es un módulo de enlace. Odoo Apps no lo descarga con los módulos que enlaza: descárgalo junto con ellos (es gratuito). Una vez entre tus módulos, Odoo lo instala solo en cuanto están instalados Compras y Categoría (marca) en la búsqueda de productos.
 
 <ol class="steps">
 <li>Copia la carpeta del módulo en tu ruta de addons (o súbela a tu repositorio de Odoo.sh), junto a Product Search Category Display, y reinicia el servidor de Odoo.</li>
@@ -52,7 +52,7 @@ Al elegirlo, la línea toma la descripción de Odoo (o el nombre y código del p
 ## Preguntas frecuentes
 
 **¿Tengo que instalarlo?**
-No. Odoo lo instala solo cuando Compras y Categoría (marca) en la búsqueda de productos están instalados.
+No, pero tienes que descargarlo: Odoo Apps no lo trae con los módulos que enlaza. Una vez entre tus módulos, Odoo lo instala solo cuando Compras y Categoría (marca) en la búsqueda de productos están instalados.
 
 **¿Puedo seguir buscando por el código del producto del proveedor?**
 Sí. Los códigos y nombres del proveedor (pestaña *Compra* del producto) se encuentran y se muestran como en Odoo.

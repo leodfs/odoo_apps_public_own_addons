@@ -46,7 +46,7 @@ Restaurants that give invoices at the register (companies that want the table of
 
 <ol class="steps">
 <li>Copy the module folder and its required modules into your custom addons path (or add them to your Odoo.sh repository) and restart the Odoo server.</li>
-<li>Go to <span class="menu">Apps</span> and click <span class="menu">Update Apps List</span>. The module installs by itself once the restaurant and <em>POS Ticket Format</em> are installed; otherwise search for <strong>POS Restaurant Ticket Format</strong> and click <span class="menu">Activate</span>.</li>
+<li>Go to <span class="menu">Apps</span> and click <span class="menu">Update Apps List</span>. Odoo Apps does not download it with <em>POS Ticket Format</em>: download it together with it (it is free). Once it is among your modules, it installs by itself once the restaurant and <em>POS Ticket Format</em> are installed; otherwise search for <strong>POS Restaurant Ticket Format</strong> and click <span class="menu">Activate</span>.</li>
 </ol>
 
 ## Use, step by step

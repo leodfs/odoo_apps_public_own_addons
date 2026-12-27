@@ -17,6 +17,9 @@ Requirements
 * Odoo apps: Sales
 * Modules: Sales Minimum Price Control and Sale Order Line Pricelist
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 Nothing to configure. A user manual with screenshots is included in ``doc/manual``
 (English and Spanish, PDF).
 
@@ -26,6 +29,9 @@ Español
 Puente técnico que se instala solo con *Control de precio mínimo en ventas* y *Sale Order
 Line Pricelist*: una línea con su propia lista de precios toma el mínimo del nivel de
 margen de esa lista, y cambiar la lista de la línea actualiza su mínimo al instante.
+
+Es gratuito: Odoo Apps no lo descarga con los módulos que enlaza, así que
+descárgalo junto con ellos. Ya entre tus módulos, se instala solo.
 
 Support
 =======

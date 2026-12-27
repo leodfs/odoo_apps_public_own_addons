@@ -8,7 +8,7 @@ edition: Community and Enterprise
 
 In restrictive mode, *Sale Minimum Price Control* stops any quotation below the minimum price until a user allowed approves its prices. An online shop cannot wait for that: the customer pays at once, at the prices of the shop, which the company itself set in its pricelists (a promotion, a shop price below the list price).
 
-This free link, installed by itself with *Sale Minimum Price Control* and *eCommerce*, lets the shop sell at its prices and has the orders below the minimum reviewed afterwards. Any change made in the backend by a seller brings the control back.
+This free link, installed by itself with *Sale Minimum Price Control* and *eCommerce* when it is among your modules, lets the shop sell at its prices and has the orders below the minimum reviewed afterwards. Any change made in the backend by a seller brings the control back.
 
 ### What you get
 
@@ -30,6 +30,8 @@ This free link, installed by itself with *Sale Minimum Price Control* and *eComm
 | Installed by itself with | Sale Minimum Price Control and eCommerce |
 | Price | Free |
 | Languages | English, Spanish. Other languages on request. |
+
+Odoo Apps does not download it with the modules it links: download it together with them (it is free). Once it is among your modules, Odoo installs it by itself as soon as they are installed.
 
 <ol class="steps">
 <li>Copy the module folder into your custom addons path (or add it to your Odoo.sh repository), next to Sale Minimum Price Control, and restart the Odoo server.</li>
@@ -91,7 +93,7 @@ Once the prices are approved (button **Approve Prices**), the customer pays and 
 ## Frequently asked questions
 
 **Do I need to install it?**
-No. Odoo installs it by itself when Sale Minimum Price Control and eCommerce are both installed.
+No, but you have to download it: Odoo Apps does not bring it with the modules it links. Once it is among your modules, Odoo installs it by itself when Sale Minimum Price Control and eCommerce are both installed.
 
 **What if I want the shop never to sell below the minimum?**
 Keep the prices of the shop pricelists at or above the minimum. The review activities tell you when a promotion goes below it.

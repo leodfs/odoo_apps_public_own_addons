@@ -8,7 +8,7 @@ edition: Community y Enterprise
 
 Dos textos del restaurante del punto de venta de Odoo 19.0 se quedan en inglés sea cual sea el idioma del cajero: la etiqueta de los comensales en la comanda de cocina (*Guest:*) y el botón para regresar de la pantalla de división de cuenta (*Back*). Odoo los escribe dentro del código, adonde no llegan sus traducciones.
 
-Este módulo gratuito, la parte de restaurante de *POS Translation Fix*, hace traducibles esos textos e incluye su traducción al español. No cambia ningún comportamiento: la comanda y la división de cuenta funcionan igual. Se instala solo cuando el restaurante y *POS Translation Fix* están instalados.
+Este módulo gratuito, la parte de restaurante de *POS Translation Fix*, hace traducibles esos textos e incluye su traducción al español. No cambia ningún comportamiento: la comanda y la división de cuenta funcionan igual. Se instala solo cuando el restaurante y *POS Translation Fix* están instalados, siempre que esté entre tus módulos: descárgalo también.
 
 ### Qué incluye
 
@@ -39,7 +39,7 @@ Restaurantes, cafeterías y bares que trabajan en español con el punto de venta
 <ol class="steps">
 <li>Copia la carpeta del módulo y la de <em>POS Translation Fix</em> en tu ruta de addons personalizados (o añádelas a tu repositorio de Odoo.sh).</li>
 <li>Reinicia el servidor de Odoo.</li>
-<li>Ve a <span class="menu">Aplicaciones</span> y pulsa <span class="menu">Actualizar lista de aplicaciones</span>. El módulo se instala solo cuando el restaurante y <em>POS Translation Fix</em> están instalados; si no, busca <strong>POS Restaurant Translation Fix</strong> y pulsa <span class="menu">Activar</span>.</li>
+<li>Ve a <span class="menu">Aplicaciones</span> y pulsa <span class="menu">Actualizar lista de aplicaciones</span>. Odoo Apps no lo descarga con <em>POS Translation Fix</em>: descárgalo junto con él. Ya entre tus módulos, se instala solo cuando el restaurante y <em>POS Translation Fix</em> están instalados; si no, busca <strong>POS Restaurant Translation Fix</strong> y pulsa <span class="menu">Activar</span>.</li>
 <li>Comprueba que el español esté activo (<span class="menu">Ajustes › Idiomas</span>).</li>
 <li>Recarga el punto de venta en el navegador de cada caja, para que cargue los nuevos textos.</li>
 </ol>

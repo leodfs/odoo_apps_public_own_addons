@@ -8,7 +8,7 @@ edition: Enterprise
 
 *POS Preparation Display Kitchen Analysis* muestra los pedidos de la pantalla de preparación en el backend, con los minutos que cada pedido pasó en cada etapa. Con el inicio de sesión de empleados del punto de venta, cada pedido lo envía un empleado conocido: este módulo gratuito lleva ese empleado al análisis de cocina, para que el responsable compare los tiempos de servicio de las mesas de cada mozo.
 
-Se instala solo y no necesita ningún ajuste.
+Se instala solo cuando está entre tus módulos (descárgalo también) y no necesita ningún ajuste.
 
 ### Qué incluye
 
@@ -28,7 +28,7 @@ Se instala solo y no necesita ningún ajuste.
 | Aplicaciones necesarias | *POS Preparation Display Kitchen Analysis* y el inicio de sesión de empleados del punto de venta (`pos_hr`) |
 | Idiomas | Inglés, español. Otros idiomas a pedido. |
 
-El módulo **se instala solo** cuando *POS Preparation Display Kitchen Analysis* y el inicio de sesión de empleados del punto de venta (`pos_hr`) están instalados. Para instalarlo a mano: copia la carpeta del módulo en tu ruta de addons personalizados, reinicia el servidor y, en <span class="menu">Aplicaciones</span>, pulsa <span class="menu">Actualizar lista de aplicaciones</span>, busca **POS Preparation Display Kitchen Analysis HR** y pulsa <span class="menu">Activar</span>.
+Es gratuito, pero Odoo Apps no lo descarga con *POS Preparation Display Kitchen Analysis*: descárgalo junto con él. Ya entre tus módulos, **se instala solo** cuando *POS Preparation Display Kitchen Analysis* y el inicio de sesión de empleados del punto de venta (`pos_hr`) están instalados. Si ya lo estaban antes de que llegara, instálalo a mano: copia la carpeta del módulo en tu ruta de addons personalizados, reinicia el servidor y, en <span class="menu">Aplicaciones</span>, pulsa <span class="menu">Actualizar lista de aplicaciones</span>, busca **POS Preparation Display Kitchen Analysis HR** y pulsa <span class="menu">Activar</span>.
 
 La demo de este manual es el bistró *La Ribera*: los mozos Martín Salazar y Carolina Ríos inician sesión en la caja con su PIN y envían los 19 pedidos del servicio de almuerzo a las pantallas Cocina y Bar.
 

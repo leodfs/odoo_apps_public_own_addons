@@ -15,6 +15,9 @@ Requirements
 Installation
 ============
 
+Free. Odoo Apps does not download it with the modules it links: download it
+together with them. Once it is among your modules, it installs itself.
+
 Installed automatically when both modules are installed.
 
 Usage
