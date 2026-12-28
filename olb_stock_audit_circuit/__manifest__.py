@@ -1,6 +1,6 @@
 {
     "name": "Stock Audit Circuit",
-    "version": "18.0.1.3.4",
+    "version": "18.0.1.3.5",
     "author": "Olbrix",
     "company": "Olbrix",
     "maintainer": "Olbrix",

@@ -297,7 +297,7 @@ class AccountAuditExecutor(models.AbstractModel):
                    COALESCE(m.audit_closing_excluded, FALSE) AS audit_closing_paired,
                    COALESCE(m.audit_closing_settles, FALSE) AS audit_settles,
                    sm.id AS stock_move_id, sm.is_inventory,
-                   sm.purchase_line_id, src.usage AS source_usage,
+                   %(purchase_line)s AS purchase_line_id, src.usage AS source_usage,
                    dst.usage AS dest_usage,
                    %(landed)s AS landed,
                    EXISTS (
@@ -347,6 +347,12 @@ class AccountAuditExecutor(models.AbstractModel):
             "EXISTS (SELECT 1 FROM stock_landed_cost c "
             "WHERE c.account_move_id = m.id)"
             if "stock.landed.cost" in self.env else "FALSE"
+        ))
+        # The purchase line of a stock move comes with purchase_stock: without
+        # it no receipt has an order.
+        query = query.replace("%(purchase_line)s", (
+            "sm.purchase_line_id"
+            if "purchase_line_id" in self.env["stock.move"]._fields else "NULL::integer"
         ))
         params = {
             "company": company.id,

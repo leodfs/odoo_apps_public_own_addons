@@ -123,8 +123,17 @@ registry.category("web_tour.tours").add("olb_pos_translation_fix.SpanishTextsTou
                 trigger: ".ticket-screen",
                 run: () => {
                     // Only reachable this way from the tour: the right pane shows
-                    // its message when no order is selected.
+                    // its message when no order is selected. The order list is left
+                    // first, so that it opens anew (and reads the selected order)
+                    // instead of keeping the order it had.
                     window.posmodel.showScreen("ProductScreen");
+                },
+            },
+            ProductScreen.isShown(),
+            {
+                content: "open the orders with no order selected",
+                trigger: ".product-screen",
+                run: () => {
                     window.posmodel.selectedOrderUuid = null;
                     window.posmodel.showScreen("TicketScreen");
                 },
