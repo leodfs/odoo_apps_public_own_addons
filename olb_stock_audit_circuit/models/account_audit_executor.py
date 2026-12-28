@@ -330,7 +330,7 @@ class AccountAuditExecutor(models.AbstractModel):
             -- In 19 the stock move points to its entry, and an entry may
             -- gather several moves: any of them tells where it comes from.
             LEFT JOIN LATERAL (
-                SELECT s.id, s.is_inventory, s.purchase_line_id,
+                SELECT s.id, s.is_inventory, %(purchase_line)s AS purchase_line_id,
                        s.location_id, s.location_dest_id
                 FROM stock_move s
                 WHERE s.account_move_id = m.id
@@ -351,6 +351,12 @@ class AccountAuditExecutor(models.AbstractModel):
             "EXISTS (SELECT 1 FROM stock_landed_cost c "
             "WHERE c.account_move_id = m.id)"
             if "stock.landed.cost" in self.env else "FALSE"
+        ))
+        # The purchase line of a stock move comes with purchase_stock: without
+        # it no receipt has an order.
+        query = query.replace("%(purchase_line)s", (
+            "s.purchase_line_id"
+            if "purchase_line_id" in self.env["stock.move"]._fields else "NULL::integer"
         ))
         params = {
             "company": company.id,
